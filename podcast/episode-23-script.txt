@@ -1,0 +1,31 @@
+Episode Twenty-Three. Control plans, standard work, and control charts.
+
+Welcome to Control, the final step of the road map, and the one beginners love to skip. It's the reason most improvements quietly die a few months later. Control locks your gain in, so the problem can't creep back once you've moved on. Three tools do the heavy lifting.
+
+The first you've already met: standard work. It's the documented, agreed best method, so your improvement becomes how we do it now, rather than a heroic one-off. Pair it with visual management, from module one, so that any drift from the method is obvious at a glance.
+
+The second is the control plan. It's a simple table that answers five questions for each important measure. What do we monitor? How often? By whom? What's the acceptable range? And, crucially, what do we do if it goes out of that range? That last one is the reaction plan. The control plan is your hand-over document. It lets the process owner keep the gain without you. Put simply, no control plan means no sustained improvement.
+
+The third is the signature tool of Control: statistical process control, built around the control chart. A control chart is just a chart of your measure over time, with three extra lines on it. There's a centre line, which is the process average. And there's an upper control limit and a lower control limit, set at roughly three sigma above and below that average.
+
+The chart separates two different kinds of variation. The first is common-cause variation, the normal, random wobble inside the limits. You leave it alone; in fact, reacting to it, which we call tampering, makes things worse. The second is special-cause variation, a point outside the limits, or an unnatural pattern. That means something specific happened, and you investigate it.
+
+Now, one distinction you must never blur. Control limits come from the process's own data, and they tell you what the process does. Specification limits are different. They come from the customer, and they tell you what the process should do. They are not the same thing, and you never draw the customer's specification limits on a control chart.
+
+Let's make it real with our leave example. Picture the daily approval time data: twenty-five days of hours taken to approve a leave request. Using the standard individuals and moving-range method, the centre line, the average, comes out at about six point three hours. The average moving range, the typical jump from one day to the next, is one point four seven. To get the upper control limit, you take six point three and add two point six six times that average moving range, which lands you at about ten point two hours. The lower control limit works out at about two point four hours. Now look across the days. Day eighteen reads eleven point four hours, above the upper control limit. That's a special cause. On that day, something specific went wrong, perhaps a manager was away and nobody covered. So you investigate that day, not the whole process. Every other day is just common-cause wobble, and you leave it well alone.
+
+Chart the measure, react only to special causes, and you'll catch any backsliding the moment it begins.
+
+Let's gather the words. The control plan is your table of what, how often, who, limits, and reaction for each measure. Statistical process control is using charts to watch a process over time. A control chart has a centre line and control limits. Common-cause variation is the normal wobble you leave alone; special-cause variation is a point outside the limits that you investigate. Control limits come from the process; specification limits come from the customer. And tampering is over-reacting to normal noise, which only adds variation.
+
+Here's your task. Open the daily approval time dataset. Work out the average for your centre line, then the moving ranges, each one the size of a day's jump from the day before, and average those too. Your upper limit is the average plus two point six six times the average moving range; your lower limit is the average minus the same amount. Plot all the points with the three lines, and confirm that day eighteen sits above the upper limit. Then open the control plan template, and draft a control plan for your own project.
+
+And now, three quick questions. Pause after each.
+
+Question one. What's the difference between common-cause and special-cause variation? ... Common-cause is normal random wobble, which you leave alone; special-cause is a point outside the limits, which you investigate.
+
+Question two. Do control limits come from the customer? ... No. They come from the process's own data. It's the specification limits that come from the customer.
+
+Question three. What is tampering? ... Reacting to normal noise as if it were a real signal, which only makes the variation worse.
+
+That's episode twenty-three. You can now build the monitoring that catches backsliding the instant it starts. Next time, we hand the process over, confirm the gain with hard numbers, and close the project cleanly. See you there.

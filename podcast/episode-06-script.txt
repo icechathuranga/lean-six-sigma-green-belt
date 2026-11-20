@@ -1,0 +1,23 @@
+Episode Six. The value stream map, flow, and pull.
+
+Last time we tidied up with five S. Now let's pull back and look at a whole process at once, end to end, on a single page. The tool for that is called a value stream map. A value stream map is a picture of the entire process, every step from start to finish, and crucially, it records the time each step takes and the waiting that happens in between the steps. That's what makes it different from a quick flowchart. A flowchart just shows the steps. A value stream map deliberately writes down two numbers for every single step.
+
+The first number is the process time. That's how long the actual, hands-on work takes. The second number is the lead time. That's how long the item sits in that stage in total, including all the waiting. Now watch what happens when you add them up. Add up all the lead times, and you get the total lead time, which is how long the customer actually waits, start to finish. Add up just the process times, and you get the value-added time, the real work. The gap between those two numbers is your opportunity. There is nothing quite like seeing, on one page, that a process holds four hours of real work, spread out across five whole days. It's a wake-up call, and a powerful one.
+
+A value stream map helps you improve three big Lean ideas. The first is flow. Flow is work moving smoothly, one piece at a time, without piling up anywhere. The opposite of flow is batching, where you let work stack up and then process it all in one go. Batching feels efficient, but it quietly creates waiting and inventory. The second idea is pull. Pull means you only start new work when there's real demand or real capacity downstream, instead of pushing more work into a queue that's already full. Pushing just makes the pile bigger. And the way you create pull in practice is with a Kanban, a visual signal or board that limits how much work is in progress at once.
+
+The third idea is takt time. Takt time is the rhythm of customer demand, the pace your process has to keep up with. Here's how you find it. Say forty leave requests arrive across an eight-hour day. You take the eight hours and divide by the forty requests, and that gives you twelve minutes. So a request arrives, in effect, every twelve minutes, and that's the beat your process must match.
+
+Let's gather today's terms. A value stream map is an end-to-end picture of a process, recording both process time and waiting time. Process time is hands-on work; lead time is total elapsed time, including waiting. Flow is smooth, one-piece movement, and its opposite is batching. Pull means starting work on real demand, while push forces work into queues. A Kanban is the visual signal that limits work in progress to create pull. And takt time is the available time divided by customer demand, the pace you must keep.
+
+Here's your task before next time. Sketch a simple value stream map for the leave-approval process, on paper is fine. For each step, write those two numbers: the process time, and the lead time including waiting. Add up both columns. Then work out the Process Cycle Efficiency, which is the total process time divided by the total lead time. If it comes out under twenty-five percent, congratulations, you have a classic mostly-waiting process, and that is exactly the sweet spot for Lean. Hold on to this sketch, because it feeds straight into our next module.
+
+And now, three quick questions to check it stuck. I'll pause after each.
+
+Question one. What two times does a value stream map record for each step? ... The process time, and the lead time, which includes the waiting.
+
+Question two. What's the difference between push and pull? ... Push forces work into queues; pull starts work only when there's real demand downstream.
+
+Question three. Demand is sixty requests across a six-hour window. What's the takt time? ... You divide six hours by sixty requests, which comes to six minutes per request.
+
+That's episode six, and that completes Module One. You can now see waste and map a process. Next time, we begin Module Two, Define, where we turn a vague complaint into a sharp, scoped project, starting with the Voice of the Customer. See you there.

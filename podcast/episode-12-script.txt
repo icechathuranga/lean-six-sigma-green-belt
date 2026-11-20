@@ -1,0 +1,27 @@
+Episode Twelve. Types of data, and operational definitions.
+
+Before you collect a single number, you need to know what kind of data you're dealing with, because the kind you have decides which tools you're allowed to use later on. There are two families, and the distinction is simple once you see it.
+
+The first family is continuous data, sometimes called variable data. This is anything measured on a scale, where the value can land anywhere, including in between, with decimals. Time is continuous, two point eight days. Money is continuous. So are temperature and length. Continuous data is rich, it carries a lot of information, so whenever you can get it, you should.
+
+The second family is discrete data, sometimes called attribute data. This is counts and categories. The number of defects. Pass or fail. Yes or no. The type of error. Discrete data is usually easier to collect, you just tick a box, but it carries far less information.
+
+Here's the rule of thumb worth remembering. Continuous beats discrete. Knowing the resolution time of a ticket in hours, a continuous measure, tells you enormously more than simply knowing whether it was late or on time, a discrete one. The label late or on time hides how late, and how late is exactly what you want to improve. So reach for the richer, continuous measure whenever it's within your grasp.
+
+Now the second big idea of this episode, and it's one beginners skip at their peril, the operational definition. An operational definition is a crystal-clear, agreed rule for how you measure something, written so precisely that two different people measuring the same thing come back with the very same number.
+
+Let me show you why it matters. Suppose your measure is resolution time. Sounds obvious, doesn't it? But it's hopelessly ambiguous. Does the clock start when the request arrives late at night, or the next morning? Does it stop when someone first reads it, or when the decision is actually recorded? Do weekends count? An operational definition pins all of that down. For example, resolution time is the number of business hours between the moment a request is submitted and the moment a decision is recorded, counting only Monday to Friday, nine in the morning to five in the afternoon, and excluding public holidays. Now there's no room for argument. Without a definition like that, your data is just noise, because different people quietly count it differently, and you would never know.
+
+Let's gather the words. Continuous data, also called variable data, is measured on a scale and is the richer of the two; think time, cost, and length. Discrete data, also called attribute data, is counts and categories; think defects, pass or fail, and type of error. And an operational definition is an exact, agreed rule for how to measure, so that the result is repeatable no matter who does the measuring.
+
+Here's your task before the next episode. Take the thing your customer cares most about, your Critical-to-Quality measure, and write a full operational definition for it. Then hand it to a colleague and ask one question. Could you measure this, and get the very same number I would? Keep refining the wording until the honest answer is yes.
+
+And now three quick questions to check it stuck. I'll pause after each, so you can answer in your head first.
+
+Question one. Which is richer, continuous or discrete data? ... The answer: continuous data, because it carries far more information.
+
+Question two. Classify this one, the number of rejected invoices. ... The answer: that's discrete data, because it's a count.
+
+Question three. Why do you need an operational definition? ... The answer: so that different people measure the same thing in exactly the same way, and the numbers can be trusted.
+
+That's episode twelve. Next time, we turn that definition into a proper data collection plan, and learn how to sample a process without measuring every last thing. See you there.

@@ -1,0 +1,23 @@
+Episode Nine. SIPOC, and the high-level process map.
+
+Last time we wrote the project charter. Now, before we dive down into the fine detail of how a process works, we need the opposite: a bird's-eye view, the whole thing seen from above. The tool for that has a slightly odd name. It's called SIPOC, which we say as "sigh-pock", and it's really just five columns. Each letter stands for one column, so let me walk you through them.
+
+S is for Suppliers: the people who provide the inputs. For leave approvals, that's the employee, and their manager. I is for Inputs: what actually goes into the process. That's the leave request form, and the employee's remaining leave balance. P is for Process: the high-level steps, and we'll come back to that one in a moment. O is for Outputs: what comes out the other end. That's an approved or rejected decision, and an updated leave balance. And C is for Customers: who receives those outputs. That's the employee, and payroll, and the manager doing their planning. Suppliers, Inputs, Process, Outputs, Customers. SIPOC.
+
+Now, the P in the middle, the Process, is where beginners go wrong, so here's the trick. Keep the Process column to just five to seven high-level steps, and no more. For leave approvals, that might be: submit the request, validate the leave balance, route it to the manager, make the decision, and notify the employee. Five steps. That's it. SIPOC is a summary, not a detailed map. The detailed map comes later, in the Measure module. The whole value of SIPOC is that it gets everyone to agree on the boundaries of the process, where it starts and where it ends. And that quietly prevents one of the most common disasters in improvement work: two people discovering, halfway through, that they thought they were fixing completely different things.
+
+One more practical tip on how to fill it in. Even though it reads from left to right as Suppliers, Inputs, Process, Outputs, Customers, you don't build it in that order. You build it from the middle out. Do the Process steps first. Then go to the right: the Outputs, then the Customers. Then go back to the left: the Inputs, then the Suppliers. Process, Outputs, Customers, Inputs, Suppliers. It's much easier that way.
+
+Let's gather today's terms. SIPOC stands for Suppliers, Inputs, Process, Outputs, and Customers, and it's a one-page overview of a process. And the high-level process map is just that middle column, the five to seven step summary, the P in SIPOC.
+
+Here's your task before next time. There's a SIPOC template in the templates folder. Copy it, and complete a SIPOC for your process. Keep that Process column to seven steps at the very most. Then, and this is the valuable part, share it with someone else who knows the process, and see whether they agree on where it starts and where it ends. Any disagreement you find there is pure gold, because it's a misunderstanding caught early, before it costs you anything.
+
+And now, three quick questions to check it stuck. I'll pause after each.
+
+Question one. What do the letters in SIPOC stand for? ... Suppliers, Inputs, Process, Outputs, and Customers.
+
+Question two. How many steps should the Process column have? ... About five to seven. It's a summary, remember.
+
+Question three. What problem does SIPOC prevent? ... Confusion and disagreement about the boundaries of the process, and its scope.
+
+That's episode nine. Next time, we finish Module Two with the part that makes or breaks real projects: the people, your stakeholders, your team, and the gate check that tells you Define is truly done. See you there.

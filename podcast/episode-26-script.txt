@@ -1,0 +1,25 @@
+Episode Twenty-Six. Your capstone project, part two. Improve, Control, and present.
+
+Here we are, the final episode. Last time you framed your problem, measured a real baseline, and proved a root cause. Now you finish the job: you fix it, you lock the gain in, and you tell the story. Let's bring it home.
+
+Step four, Improve. By now this should feel familiar. Brainstorm at least eight possible solutions to your root cause, then plot them on an impact and effort matrix, and pick one or two quick wins, the high-impact, low-effort ones. Design a poka-yoke if you possibly can, so the error becomes impossible or catches itself. Then write a pilot plan, and if it's feasible, actually run it, measuring the results in exactly the same way you measured your baseline. Compare the before and the after, and run a hypothesis test if you have the data. Your Improve gate is simple: real evidence that your fix moves the metric.
+
+Step five, Control, and this is the step that makes it all last. Pull out the control plan template. Write the standard work for your new method, so it becomes how it's done now. Build a control chart to monitor your measure going forward. Complete your control plan, the what, the how often, the who, the limits, and the reaction plan. And agree the process owner, the person who'll take it over from you. Your Control gate is a finished control plan with a named owner on it.
+
+Step six, present your results, on one page or a few slides. And here's the universal storyboard, the same order every good project uses. First, the problem and the goal, straight from your charter. Second, the baseline, your before numbers. Third, the root cause, what you proved and how you proved it. Fourth, the solution, what you actually changed, including your poka-yoke. Fifth, the results, before against after, with your significance test. Sixth, the control, how it stays fixed and who owns it. And seventh, what's next, where this fix could be replicated. If you can tell that story, with numbers, for one real process, then here's the truth: you can do what a Green Belt does.
+
+Let's gather the thread one last time. In Improve, you generate many solutions, pick your quick wins, mistake-proof them, and pilot before you commit. In Control, you write standard work, build your chart, complete the control plan, and name an owner. And to present, you walk the seven-step storyboard from problem all the way to replication.
+
+Here's your final task. Finish your project. Run your Improve step, set up your Control so the gain can't slip away, and then build that seven-part story, with numbers, on a single page. And take a moment to score yourself honestly, from one to five on each: did you frame a clear, scoped problem, measure a real baseline, prove a root cause, choose deliberately among solutions, pilot the change, put a control plan in place with an owner, and tell the before-and-after story? Anything that scores low is simply your next bit of study.
+
+And now, three last questions, about your own project. Pause, and answer honestly.
+
+Question one. Have you passed your Improve gate, with real evidence that your fix moves the metric? ... If your before-and-after numbers show the change, then yes.
+
+Question two. Have you passed your Control gate, with a finished control plan and a named owner? ... If someone other than you now owns the monitoring, you've locked the gain in.
+
+Question three. Can you tell the whole story, from problem to results to replication, with numbers rather than adjectives? ... If you can, then you can genuinely do what a Green Belt does.
+
+So where do you go from here? Run a second project, because that's the fastest way to deepen the skill. Deepen your statistics when you're ready, with hypothesis tests, regression, and design of experiments. If you ever want the certificate, your skills now map directly onto the recognised Green Belt syllabuses, and you'd simply add some exam practice. And spread it: teach a colleague the whole story, because teaching is the best test of mastery there is.
+
+And that's the course. You began not knowing what Six Sigma even was, and now you can take a real process, measure it, find out what's truly wrong, fix it with evidence, and make the gain last. That is exactly what a Green Belt does. So congratulations, thank you for walking the whole road with me, and now go and find a process that annoys you, and make it better.

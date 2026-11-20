@@ -1,0 +1,23 @@
+Episode Five. Five S, and visual management.
+
+Last time we learned to spot the eight wastes. Now let's do something about them, starting with the simplest, friendliest tool in all of Lean. It's called five S, and it's often a team's very first win, because it's easy, it's visible, and it works. Five S organises a workspace, and here's the lovely part, it works just as well on a digital space as a physical one, so that waste and problems become obvious instead of hidden. There are five steps, and all five start with the letter S.
+
+Step one is Sort. Remove what you don't need. Delete the dead files, archive the stale tickets, clear out the clutter. Step two is Set in order. A place for everything, and everything in its place. That means a clear folder structure, and a standard way of naming things. Step three is Shine. Clean and inspect, regularly. Clear your inbox each day, keep the shared drive tidy. Step four is Standardise. Take those first three steps and turn them into a routine that everyone follows, written down. And step five is Sustain. Keep the discipline going, and audit it. A ten-minute tidy-up, once a month, on a simple checklist.
+
+Now, five S sounds almost too trivial to matter. But a tidy, standardised workspace quietly removes Motion waste and searching waste every single day, all that time lost hunting for the file, the form, the information. And it does something else too. It's a culture-builder. It proves, in a small and visible way, that a little discipline creates real improvement. That belief matters for everything that comes later.
+
+Five S has a sibling idea, and it's just as powerful: visual management. Visual management means making the status of your work visible at a single glance, so that problems jump straight out at you. A Kanban board, with columns for to-do, doing, and done, is visual management. A red, amber, and green dashboard is visual management. Here's the simple test. If you have to go and ask someone how things are going, then your management isn't visual enough yet. Good visual management answers the question before anyone has to ask it.
+
+Let's gather today's terms. Five S is Sort, Set in order, Shine, Standardise, and Sustain, a method for organising a space so that waste becomes visible. And visual management is making the status of work obvious at a glance, with boards, dashboards, and signals.
+
+Here's your task before next time. Run a digital five S on just one folder, or on your email. Sort: delete or archive anything you haven't touched in six months. Set in order: agree on one naming pattern, something like the year, then the month, then the day, then the topic, so that everything lines up neatly. Then Shine, Standardise, and Sustain together: write a simple three-line rule, and set yourself a reminder to repeat it every month. And here's the satisfying bit, notice how long you used to spend hunting for files. That reclaimed time is your saving, and it's real.
+
+And now, three quick questions to check it stuck. I'll pause after each.
+
+Question one. List the five S steps, in order. ... Sort, Set in order, Shine, Standardise, and Sustain.
+
+Question two. Which two wastes does five S mainly attack? ... Motion and excess processing, all that time lost searching for things.
+
+Question three. What is visual management for? ... So that the status of the work is obvious at a glance, without anyone having to ask.
+
+That's episode five. Next time, we zoom out and draw the whole process on one page, with a value stream map, and we meet two ideas that make work flow: flow itself, and pull. See you there.

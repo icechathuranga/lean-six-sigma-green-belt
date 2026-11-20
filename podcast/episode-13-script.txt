@@ -1,0 +1,25 @@
+Episode Thirteen. Your data collection plan, and sampling.
+
+The temptation, when you need data, is to grab whatever happens to be lying around, whatever the system will cough up most easily. Resist it. A little planning here saves you from collecting the wrong thing, or collecting the right thing in a way you can't trust. So before you gather anything, write a short data collection plan. It answers a handful of plain questions.
+
+What are you measuring? That's your operational definition from last episode, the exact rule. How much, and how often? That's your sample size, and how frequently you'll take a reading. How will you collect it? Perhaps a system export, perhaps a manual tally, perhaps a stopwatch. Who will do the collecting, and over what period of time? And finally, how will it be recorded, usually a simple sheet with a column for each thing you're noting. Answer those, and you have a plan that anyone could pick up and follow.
+
+Now, sampling. In almost every real process, you can't measure everything. You haven't the time, and you haven't the need. Instead you measure a sample, a smaller subset that stands in for the whole. But a sample is only useful if it's representative, and that word carries a lot of weight. Representative means the sample reflects the real range of conditions the process actually sees. Here's the classic trap. If you only measure Monday mornings, but the process behaves quite differently on a busy Friday afternoon, your sample is lying to you. It looks like data, but it's painting a false picture. So spread your sampling across the real conditions, the quiet days and the busy ones, the start of the month and the end of it.
+
+How big should the sample be? Bigger samples give you more trustworthy estimates, but they cost more to gather, so there's a balance to strike. The good news for a first baseline is that you don't need a mountain of numbers. For continuous data, somewhere from a few dozen up to around a hundred data points is often plenty to get an honest picture.
+
+One lovely little tool for collecting counts as they happen is the check sheet, sometimes called a tally sheet. You set it up with rows for each type of defect and columns for each time period, and then you simply add a tally mark each time one occurs. The beauty of it is that, by the time you've finished collecting, the pattern of marks already looks like a rough chart. Your data collection and your first glimpse of the answer arrive together.
+
+Let's gather the words. A data collection plan is the what, the how much, the how, the who, and the when of gathering your data. A sample is the representative subset you actually measure. Representative means the sample reflects the full, real range of conditions. And a check sheet is a structured tally sheet for collecting counts live, as the work happens.
+
+Here's your task before the next episode. Find the data collection plan template in your templates folder, copy it, and fill it in for your own measure. Decide your sample size and the period you'll cover. And if you possibly can, start collecting this week, even twenty data points is a real beginning.
+
+And now three quick questions to check it stuck. I'll pause after each, so you can answer in your head first.
+
+Question one. Name three things a data collection plan specifies. ... The answer: what you're measuring, how much and how often, and how, who, and when it's collected.
+
+Question two. What makes a sample trustworthy? ... The answer: being representative, reflecting all the real conditions the process sees.
+
+Question three. What is a check sheet used for? ... The answer: collecting counts, or tallies, live and in a structured way.
+
+That's episode thirteen. Next time, we take our pile of collected numbers and learn to summarise it honestly, with the centre and the spread, our first real statistics. See you there.

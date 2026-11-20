@@ -1,0 +1,23 @@
+Episode Eight. The project charter.
+
+Last time we captured what the customer needs. Now we write it all down in one place. The project charter is the single most important document in Define, and maybe in the whole project. It's a one-page agreement that says, plainly, what we're doing and why. And its real magic is that it stops the project drifting, because everyone signs up to it before any work begins. Let's walk through what goes on that page.
+
+First, the business case: why this matters at all. You link it to money, to customers, or to risk. For example: late leave approvals cause scheduling conflicts, and forty or more complaints a month. Second, the problem statement: the pain itself, stated with numbers, and, this part is important, with no causes and no solutions in it. For example: over the last three months, only sixty-two percent of leave requests were decided within one working day, and the average decision took two point eight days. Third, the goal statement: specific and measurable, usually in the shape of "improve this thing, from where it is now, to a target, by a date." For example: increase on-time decisions from sixty-two percent to ninety-five percent by the end of the second quarter. A good goal is what we call SMART, which stands for Specific, Measurable, Achievable, Relevant, and Time-bound.
+
+Fourth, the scope: what's in, and, just as importantly, what's out. In might be the manager approval step. Out might be the separate payroll system. Being clear about the frame, what's in-frame and what's out-of-frame, is how you stop something called scope creep, which is when a project quietly grows and grows until it can never be finished. Fifth, the team and the roles, which we'll cover in a later episode. And sixth, the milestones, rough dates for each phase of our DMAIC road map.
+
+Now, two rules that beginners break all the time, so let's say them clearly. Rule one: the problem statement must not contain a cause or a solution. "Approvals are slow because managers are lazy" is not a problem statement. It's a guess about the cause, and you haven't done the Analyze step yet, so you don't actually know. Rule two: the goal must be measurable. "Make approvals better" is a wish, not a goal. If you can't put a number on it, keep working on it.
+
+Let's gather today's terms. The project charter is the one-page agreement that defines the project. The problem statement is the measured pain, with no causes and no solutions. The goal statement is a SMART goal: Specific, Measurable, Achievable, Relevant, and Time-bound. The scope is what's in and what's out. And scope creep is the uncontrolled growth of a project's boundaries.
+
+Here's your task before next time. There's a project charter template in the templates folder. Copy it, and fill it in for the process you've chosen. When you write the problem statement, put at least one number in it, and if you don't have real data yet, estimate, you'll replace it with real numbers in the Measure step. This charter becomes the backbone of your final project, so it's worth the effort.
+
+And now, three quick questions to check it stuck. I'll pause after each.
+
+Question one. What two things must a problem statement never contain? ... A cause, and a solution.
+
+Question two. What does SMART stand for? ... Specific, Measurable, Achievable, Relevant, and Time-bound.
+
+Question three. Why is defining what's out of scope so important? ... Because it prevents scope creep, the project growing until it can't be finished.
+
+That's episode eight. Next time, we rise up for a bird's-eye view of the whole process, with a one-page tool called SIPOC. See you there.

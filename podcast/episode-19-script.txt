@@ -1,0 +1,23 @@
+Episode Nineteen. Ranking risk, and closing Analyze.
+
+Before we leave Analyze, let's turn and look forward, at risk. The tool for it is failure modes and effects analysis, a slightly grand name for a very practical table. For each step of your process it asks three down-to-earth questions. What could go wrong here? How bad would it be? And how should we prioritise fixing it?
+
+Here's how the table works. For every potential failure mode, every specific way a step could go wrong, you score three things, each on a scale from one to ten. The first is severity, how bad is the impact if this failure actually happens? The second is occurrence, how often is it likely to happen? And the third is detection, how likely are we to catch it before it ever reaches the customer? Now pay close attention to detection, because it runs backwards from what you'd expect. Here a high score is bad. A detection score of ten means we'd almost never notice the failure, it would sail straight through to the customer. A low detection score is the good one.
+
+Then you combine the three. You multiply severity by occurrence by detection, and the result is called the risk priority number. Since each of the three scores runs up to ten, the risk priority number can land anywhere from one up to a thousand. You sort the whole table by that number, largest first, and you attack the biggest ones first. That's the real magic of the tool. It takes a vague, anxious feeling that lots could go wrong, and turns it into a ranked to-do list. And it pairs beautifully with the fishbone and the Pareto you already built, each one closing in on the same truth from a different angle.
+
+Now, the gate check that closes the whole Analyze phase, because this is a genuine milestone. By the end of Analyze you should be able to name your verified root cause, or causes, the one or two causes you have actually shown, with data, truly drive the problem. And by data I mean a Pareto that points at them, a t-test that confirms a difference, a clear five whys chain, real evidence, not a hunch. If you're still guessing, here's the hard truth, stay in Analyze. Don't move on yet. Jumping to solutions before you've proven the root cause is the single most common reason improvement projects fail. So be honest with yourself at this gate.
+
+Let's gather the words. Failure modes and effects analysis is a table that ranks your risks. A failure mode is a specific way a step could go wrong. Severity, occurrence, and detection are the three scores, each from one to ten. The risk priority number is severity times occurrence times detection, and the higher it is, the sooner you tackle it. And a verified root cause is one proven with data, not merely assumed.
+
+Here's your task before the next episode. Open the failure modes template in your templates folder. List four to six failure modes for your process, score each for severity, occurrence, and detection, multiply them into a risk priority number, and sort the list. Does the top risk match the root cause your five whys and your Pareto pointed to? Finally, write your one-sentence verified root cause statement, and with that, Analyze is closed.
+
+And now three quick questions to check it stuck. I'll pause after each, so you can answer in your head first.
+
+Question one. What three scores make up a risk priority number? ... The answer: severity, occurrence, and detection.
+
+Question two. In this tool, does a high detection score mean good or bad? ... The answer: bad, a high score means you're unlikely to catch the failure.
+
+Question three. What must you have before leaving Analyze? ... The answer: a root cause verified with data, not a guess.
+
+That's episode nineteen. Next time, we open Module Five, Improve, and start generating and choosing the solutions that will fix that root cause. See you there.

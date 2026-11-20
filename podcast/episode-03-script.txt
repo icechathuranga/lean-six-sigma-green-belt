@@ -1,0 +1,31 @@
+Episode Three. The DMAIC road map, and measuring how good a process really is.
+
+Every Lean Six Sigma project follows the same five-step road. Learn these five words, and you have the skeleton of everything that follows. The five steps spell DMAIC, which we say as "duh-may-ick".
+
+The D is for Define. What is the problem? Who cares about it? What is the goal? The M is for Measure. How big is the problem, really? We get the baseline, with data. The A is for Analyze. What is the root cause? We prove it, we don't guess. The I is for Improve. We design and test a fix that removes that root cause. And the C is for Control. We lock the gain in, so the problem doesn't creep back.
+
+The real discipline of DMAIC is this. You do not jump to solutions. Beginners, and busy managers, love to leap from "here's a problem" straight to "here's my fix". DMAIC forces you to measure, and find the root cause, first. That patience is exactly why it works.
+
+Now, how do we put a number on how good a process is? Let me give you two simple measures.
+
+The first is called DPMO, which stands for Defects Per Million Opportunities. We scale everything to "per million", so that any process, big or small, can be compared on one ruler. An opportunity is simply a chance to get something wrong. To find the DPMO, you take the number of defects, divide it by the number of opportunities, and multiply by one million.
+
+Let's do a real example. Suppose you check one thousand two hundred onboarding forms. Each form has five fields that could be wrong, so that's five opportunities per form. One thousand two hundred forms, times five fields, gives six thousand opportunities in total. Now suppose you find twenty-three wrong fields. Twenty-three divided by six thousand, times one million, comes to about three thousand eight hundred defects per million. That means the process is right about ninety-nine point six percent of the time. On the sigma scale, that's roughly four point two sigma. Not bad at all.
+
+Here's that sigma scale, so you get a feel for it. A two sigma process is right about sixty-nine percent of the time. Three sigma, about ninety-three percent. Four sigma, about ninety-nine point four percent. Five sigma, about ninety-nine point nine seven percent. And a six sigma process is right nearly all of the time: only three point four defects in every million. Notice how brutally hard the top end is. Most everyday business processes sit around three to four sigma, and that is exactly where a Green Belt creates value.
+
+There's one more number worth knowing, for a process with several steps. It's called Rolled Throughput Yield. It's the chance that a single item passes through every step with no defect at all, and you find it by multiplying the steps' yields together. Here's the eye-opener. Imagine a four-step process, where the steps are ninety-five, ninety, ninety-eight, and ninety-two percent good. Each step looks pretty healthy. But multiply them together, and only about seventy-seven percent of items sail through clean. All the hidden rework lives in that gap.
+
+Let's gather the words. DMAIC is the five-step road: Define, Measure, Analyze, Improve, Control. An opportunity is a single chance to create a defect. DPMO is defects per million opportunities, our universal ruler. Yield is the percentage done right. And Rolled Throughput Yield is the chance of passing every step clean, found by multiplying the yields together.
+
+Here's your task. Grab a calculator, or a spreadsheet. A payroll team runs five hundred payslips, each one a single opportunity, and eight of them come out wrong. Work out the defects per million, and the yield. The answer is sixteen thousand defects per million, and ninety-eight point four percent right. See if you can get there yourself.
+
+And now the three quick checks. Pause after each.
+
+Question one. Put the five DMAIC steps in order, and say what each is for. ... Define, to frame the problem. Measure, to get the baseline with data. Analyze, to find the root cause. Improve, to fix it. And Control, to keep it fixed.
+
+Question two. Why do we convert everything to defects per million? ... So that any process, large or small, can be compared on one single ruler.
+
+Question three. A three-step process has yields of ninety-nine, ninety-nine, and ninety-nine percent. Is the overall yield ninety-nine percent? ... No. You multiply them, and it comes to about ninety-seven percent. Small losses stack up.
+
+That's episode three, and that completes your foundations. You now understand why Lean Six Sigma exists, and the map you'll follow. Next time, we begin Module One, and we learn to see waste everywhere. See you there.

@@ -1,0 +1,29 @@
+Episode Fifteen. Trusting your data, and setting your baseline.
+
+Two final ideas close out Measure, and both are about honesty. First, can you trust your measurements? And second, how good is your process today, as a single, defensible number?
+
+Start with trust. Before you blame the process for its wobbles, check your ruler. This discipline has a name, measurement system analysis. If two people time the very same request and come back with quite different numbers, then some of the variation you're seeing isn't the process at all, it's noise in the measuring itself. Measurement system analysis asks two questions of your ruler. Is it accurate, meaning right on average? And is it precise, meaning consistent when you repeat it? For continuous data, the formal study is called a Gage R and R, which checks repeatability, the same person getting the same answer twice, and reproducibility, different people getting the same answer. As a beginner you don't need to run the full study, but you absolutely must ask the question out loud, do I trust how this was measured? Timestamps from a system are usually trustworthy. A human with a stopwatch, often not.
+
+Now the headline of the whole Measure phase, your baseline, which we capture through process capability. Capability compares your process's spread against the customer's limits, the acceptable bounds from your Critical-to-Quality requirement. We call those the upper spec limit and the lower spec limit, the highest and lowest values the customer will accept.
+
+There are two capability indices. The first is the potential capability, which we say as C-P. It compares the spec width to the spread, but ignores whether you're centred between the limits. You work it out by taking the upper spec limit minus the lower spec limit, and dividing that by six times the standard deviation. The second, and the one that matters more, is the actual capability, which we say as C-P-K. It does the same job, but it penalises you for being off-centre. You take the smaller of two numbers, the upper spec limit minus the mean divided by three times the standard deviation, and the mean minus the lower spec limit divided by three times the standard deviation.
+
+How do you read the result? A C-P-K of one point three three or above is generally considered healthy. Around one point zero is marginal. And below one point zero means you're regularly producing defects, slipping outside the customer's limits.
+
+Let's put real numbers on it, using our ticket file. The service target is to resolve within twenty hours, that's the upper spec limit, with no meaningful lower limit here. Our mean was about eleven point six hours, and our standard deviation about two point seven five. So the upper capability is twenty minus eleven point six, which is eight point four, divided by three times two point seven five, which is eight point two five. That comes to about one point zero two, which is marginal. In plain terms, today essentially every ticket meets the target, but there's almost no safety margin, so a small worsening in the average or the spread would start breaking the promise.
+
+And that single sentence is the trophy of your Measure phase. Today the process runs at a C-P-K of about one point zero against our twenty-hour target, with a mean of eleven point six hours and a standard deviation of two point seven five hours. In Analyze you'll find out why. In Improve you'll push that number up.
+
+Let's gather the words. Measurement system analysis is checking that your measurements are accurate and precise. A Gage R and R is a study of repeatability and reproducibility. The spec limits, upper and lower, are the customer's acceptable bounds, drawn from your Critical-to-Quality requirement. The potential capability, C-P, compares spread to the spec width but ignores centring. The actual capability, C-P-K, penalises being off-centre, and one point three three or above is healthy. And the baseline is your measured starting point, the before, that you'll improve against.
+
+Here's your task before the next episode. Using the ticket file, and an upper spec limit of twenty hours, compute the upper capability yourself, and confirm you land near one point zero. Then write your own one-paragraph baseline statement, with real numbers if you have them, estimates if you don't. That closes Measure.
+
+And now three quick questions to check it stuck. I'll pause after each, so you can answer in your head first.
+
+Question one. What is measurement system analysis checking? ... The answer: whether you can trust the measurements, their accuracy and their precision.
+
+Question two. What does C-P-K add over C-P? ... The answer: it penalises the process for being off-centre, not just for its spread.
+
+Question three. Is a C-P-K of zero point eight any good? ... The answer: no, below one point zero means the process regularly produces out-of-spec results.
+
+That's episode fifteen. Next time, we open Module Four and start hunting the real root cause, beginning with the five whys and the fishbone. See you there.

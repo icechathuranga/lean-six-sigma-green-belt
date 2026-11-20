@@ -1,0 +1,25 @@
+Episode Twenty-Two. Design of experiments, and planning your rollout.
+
+Most of the time, your project has one clear change to make, and you pilot it, and you're done. But sometimes several different things all affect your outcome at once, and you'd like to find the best combination of them, without spending forever. There's a smart tool for exactly that, and it's called design of experiments.
+
+Here's the old, slow way: change one thing, wait and see, then change the next thing, wait and see again. It's painfully slow, and worse, it completely misses the way factors can combine. Design of experiments does something cleverer. It changes several factors together, in a planned pattern, and then uses the results to work out both each factor's own effect and how the factors interact with one another.
+
+Let me give you a tiny example. Suppose two things might speed up how fast you resolve support tickets. The first is a new template. The second is a triage step at the start. A full factorial experiment simply tries all four combinations: neither of them, just the template, just the triage step, and then both together. From only those four runs, you learn the template's effect, the triage step's effect, and whether the two of them together help more than you'd expect from simply adding them up. That extra, surprising boost is what we call an interaction. And notice how much more you've learned than if you'd tried the template for a month, then the triage step for another month.
+
+Now, the reassuring part. As a Green Belt beginner, you do not need to master the mathematics of design of experiments. What you need is simply to recognise when it's useful, that's when you have several factors and you can run controlled trials, and to know that it exists. Honestly, many Green Belt projects never need it at all. Your t-test, your Pareto chart, and a good pilot will usually do the job. Just keep design of experiments in your back pocket for the multi-factor cases.
+
+Let's switch to the other half of this episode: planning the full rollout. Once your pilot has succeeded, it's time to plan the wider implementation. You update the standard work. You train the people who'll be doing it. You sort out any system changes that are needed. You communicate the why, so people understand the reason for the change. And you set a date. There's one thing that's easy to forget, and it matters enormously. Line up your Control measures before you roll out, not after. You want the monitoring running from day one, so that your hard-won gains can't quietly erode while nobody's watching.
+
+Let's gather the words. Design of experiments means planned experiments that vary several factors at once, to find the best settings efficiently. A factor is simply an input you can change, like the template or the triage step. A full factorial is testing every combination of the factors. And an interaction is when the factors' combined effect is different from the sum of their separate effects.
+
+Here's your task. Decide one thing about your own project. Does it have a single, clear change, in which case you go straight to a pilot? Or does it have several factors worth testing, in which case sketch a tiny two-factor table of the four combinations? Then draft your rollout checklist: standard work updated, people trained, systems changed, communication sent, and the control plan ready to go.
+
+And now, three quick questions. Pause after each.
+
+Question one. Why is design of experiments better than changing one factor at a time? ... Because it's more efficient, and it reveals the interactions between factors.
+
+Question two. Do all Green Belt projects need design of experiments? ... No. Many are solved perfectly well with a Pareto chart, a pilot, and a t-test.
+
+Question three. What should be ready before you roll out fully? ... Your control and monitoring plan.
+
+That's episode twenty-two. You can now design, test, and plan your fix, which completes the Improve module. Next time, we start the final step, Control, and learn how to lock the gain in for good. See you there.

@@ -1,0 +1,25 @@
+Episode Twenty-One. Mistake-proofing, kaizen, and piloting.
+
+Last time you chose a fix. Now let's make that fix durable. And here's a quiet truth about improvement. Some of the most lasting changes don't rely on people trying harder at all. Instead, they change the process itself, so that the error becomes impossible, or at least instantly obvious.
+
+The tool for that has a Japanese name, poka-yoke, which means mistake-proofing. It's the art of designing a step so that a mistake simply can't be made, or is caught the moment it happens. You already meet poka-yoke every day. Think of a web form that won't let you submit it until you've filled in the required field. Or a plug designed to fit either way round, so you can't possibly put it in the wrong way. Or a dropdown menu instead of a free-text box, so nobody can type in a value that doesn't exist. For our leave example, you'd make the manager a required, validated field, so that a request can never be routed to nobody at all. And here's why this beats a training session: poka-yoke doesn't depend on anyone's memory.
+
+The next idea is kaizen. It's Japanese for change for the better, and we usually translate it as continuous improvement. Kaizen is a mindset of many small, frequent improvements, rather than a few rare, giant ones. When you run a focused workshop of two to five days, where a team quickly makes improvements to one process, that's called a kaizen event, or sometimes a rapid improvement event. It's a wonderful way to land those quick wins fast.
+
+Then there's standard work. Once you've found the best way to do a step, you write it down as the agreed method, so that everyone does it the same way every time. It's a small thing that quietly becomes the backbone of the Control module, which is coming next.
+
+And now the single most important habit in this whole episode: pilot before you roll out. Never, ever flip a change on for everyone at once. Instead, run a pilot, which is a small-scale test. One team, one week, a subset of cases. A pilot does three precious things for you. First, it proves the fix actually works in the real world, not just on paper. Second, it surfaces any side-effects cheaply, while they're still small. And third, it wins over the sceptics, because now you have evidence rather than opinion. One tip: measure the pilot exactly the same way you measured your baseline, so the comparison is fair. Then you can run the hypothesis test from episode eighteen on your before-and-after data, and see whether the change is real.
+
+Let's gather the words. Poka-yoke, or mistake-proofing, is designing steps so errors can't happen or are caught instantly. Kaizen is continuous improvement through many small changes, and a kaizen event is a short, focused improvement workshop. Standard work is the documented, agreed best method for a task. And a pilot is a small-scale test of your solution before the full rollout.
+
+Here's your task before next time. For your chosen solution, design at least one poka-yoke. Ask yourself: how could I make this error impossible, or make it catch itself automatically? Then write a simple pilot plan. Who takes part, how long it runs, how many cases you'll include, and how you'll measure the results so you can compare them against your baseline.
+
+And now, three quick questions. Pause after each, and answer in your head first.
+
+Question one. What is a poka-yoke? ... A design that makes an error impossible, or immediately obvious.
+
+Question two. Why pilot before the full rollout? ... To prove the fix works, to catch side-effects cheaply, and to build buy-in with real evidence.
+
+Question three. What is kaizen? ... Continuous improvement, through many small changes.
+
+That's episode twenty-one. You can now build fixes that don't depend on memory, and test them safely on a small scale first. Next time, we meet a clever way to test several changes at once, and we plan the full rollout. See you there.

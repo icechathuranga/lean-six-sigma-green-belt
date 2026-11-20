@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Statistics Reference</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar"><div class="wrap bar-in"><a class="brand" href="../index.html"><span class="belt"></span><span class="label"><b>LSS</b> Green Belt</span></a><div class="bar-prog"><div class="track"><div class="fill" id="fill"></div></div><div class="prog-txt" id="progTxt">0 / 26 weeks</div></div><details class="nav"><summary>☰ Contents</summary><div class="nav-menu"><h5>Course</h5><a href="../index.html">Home / curriculum</a><a href="../podcast.html">🎧 Podcast (audio)</a><h5>Lessons</h5><a href="../lessons/00-foundations.html">0 · Foundations</a><a href="../lessons/01-lean-basics.html">1 · Lean Basics</a><a href="../lessons/02-define.html">2 · Define</a><a href="../lessons/03-measure.html">3 · Measure</a><a href="../lessons/04-analyze.html">4 · Analyze</a><a href="../lessons/05-improve.html">5 · Improve</a><a href="../lessons/06-control.html">6 · Control</a><a href="../lessons/07-capstone.html">7 · Capstone Project</a><h5>Templates</h5><a href="../tools/project-charter.html">Project Charter</a><a href="../tools/sipoc.html">SIPOC</a><a href="../tools/data-collection-plan.html">Data Collection Plan</a><a href="../tools/5-whys.html">5 Whys</a><a href="../tools/fishbone.html">Fishbone Diagram</a><a href="../tools/fmea.html">FMEA</a><a href="../tools/pareto.html">Pareto Analysis</a><a href="../tools/control-plan.html">Control Plan</a><h5>Reference</h5><a href="../reference/dmaic-roadmap.html">DMAIC Roadmap</a><a href="../reference/lean-8-wastes.html">The 8 Wastes</a><a href="../reference/statistics-quick-reference.html">Statistics Reference</a><a href="../reference/formulas.html">Formulas</a><a href="../reference/glossary.html">Glossary</a><a href="../reference/resources.html">Resources</a><a href="../reference/datasets.html">Practice Datasets</a></div></details><button class="icon-btn" id="theme" title="Toggle light / dark" aria-label="Toggle theme">◐</button></div></header>
+<main class="wrap" id="main">
+<article class="prose"><a class="lead-back" href="../index.html">← Course curriculum</a><h1>Cheat Sheet — Statistics in Plain English</h1>
+<blockquote><p>Everything a Green Belt beginner needs. No scary maths — just what each thing <em>means</em> and the spreadsheet formula.</p></blockquote>
+<h3>Centre (where's the middle?)</h3>
+<div class="table-wrap"><table><thead><tr><th>Term</th><th>Meaning</th><th>Spreadsheet</th></tr></thead><tbody><tr><td>Mean</td><td>The average</td><td><code>=AVERAGE(range)</code></td></tr><tr><td>Median</td><td>The middle value when sorted (ignores outliers)</td><td><code>=MEDIAN(range)</code></td></tr><tr><td>Mode</td><td>The most common value</td><td><code>=MODE(range)</code></td></tr></tbody></table></div>
+<p><em>If mean ≫ median, your data is skewed by big outliers.</em></p>
+<h3>Spread (how consistent?) — the heart of Six Sigma</h3>
+<div class="table-wrap"><table><thead><tr><th>Term</th><th>Meaning</th><th>Spreadsheet</th></tr></thead><tbody><tr><td>Range</td><td>Max − min (crude; one outlier swings it)</td><td><code>=MAX()-MIN()</code></td></tr><tr><td><strong>Standard deviation (σ)</strong></td><td>Typical distance from the mean. <strong>Smaller = more consistent.</strong></td><td><code>=STDEV(range)</code></td></tr><tr><td>Variance</td><td>σ² (spread in squared units)</td><td><code>=VAR(range)</code></td></tr></tbody></table></div>
+<h3>The bell curve (normal distribution)</h3>
+<p>About <strong>68%</strong> of values fall within <strong>1σ</strong> of the mean, <strong>95%</strong> within <strong>2σ</strong>, <strong>99.7%</strong> within <strong>3σ</strong>. This is why σ predicts how often you'll miss target.</p>
+<h3>Is a difference real or luck? (hypothesis testing)</h3>
+<ul><li><strong>p-value</strong> = chance of seeing this difference if nothing really changed.</li><li><strong>p &lt; 0.05 → statistically significant</strong> (real). p ≥ 0.05 → can't claim a difference.</li><li>Compare two averages: <code>=T.TEST(rangeA, rangeB, 2, 3)</code> → returns the p-value directly.</li><li>3+ groups → ANOVA. Category counts → chi-square.</li><li><strong>Correlation ≠ causation.</strong></li></ul>
+<h3>"How good is the process?"</h3>
+<div class="table-wrap"><table><thead><tr><th>Term</th><th>Formula</th><th>Reading</th></tr></thead><tbody><tr><td>DPMO</td><td>defects ÷ (units × opportunities) × 1,000,000</td><td>lower = better</td></tr><tr><td>Yield</td><td>(1 − defects/opportunities) × 100%</td><td>higher = better</td></tr><tr><td>RTY (whole process)</td><td>yield₁ × yield₂ × …</td><td>multiply each step</td></tr><tr><td><strong>Cp</strong></td><td>(USL − LSL) ÷ (6σ)</td><td>potential (ignores centring)</td></tr><tr><td><strong>Cpk</strong></td><td>min[(USL − mean)/3σ, (mean − LSL)/3σ]</td><td><strong>≥1.33 healthy</strong>, 1.0 marginal, &lt;1.0 defects</td></tr></tbody></table></div>
+<h3>Sigma ↔ DPMO reference (with 1.5σ shift)</h3>
+<div class="table-wrap"><table><thead><tr><th>Sigma</th><th>DPMO</th><th>Yield</th></tr></thead><tbody><tr><td>2σ</td><td>308,538</td><td>69.1%</td></tr><tr><td>3σ</td><td>66,807</td><td>93.3%</td></tr><tr><td>4σ</td><td>6,210</td><td>99.38%</td></tr><tr><td>5σ</td><td>233</td><td>99.977%</td></tr><tr><td>6σ</td><td>3.4</td><td>99.99966%</td></tr></tbody></table></div></article>
+</main>
+<footer><div class="wrap"><p>Lean Six Sigma Green Belt — a self-study course. Work at ~3 hours a week; your progress saves in this browser. <a href="../index.html">Back to the curriculum</a>.</p></div></footer>
+<script>window.LSS_PAGE={"href": "reference/statistics-quick-reference.html", "title": "Statistics Reference"};</script>
+<script src="../assets/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,29 @@
+Episode One. What is Six Sigma, and why does it exist?
+
+Let's start with a picture you probably recognise. Imagine your team promises to approve an employee's leave request within one day. Most of the time, you do. But sometimes it takes three days. Sometimes five. And nobody can really say why. That unpredictability, that feeling of never quite knowing, is the real enemy. Because customers, and here the customer is the employee waiting for an answer, don't just want things to be fast. They want things to be predictable.
+
+So here is the one-line definition. Six Sigma is a method for reducing variation and defects in a process, using data to find out what is really going on. Let's unpack those words slowly, because they carry the whole idea.
+
+First, a process. A process is simply a series of steps that turns an input into an output. Approving a leave request is a process. So is paying salaries, or fixing a support ticket, or bringing a new hire on board. Anything with steps, that takes something in and gives something out, is a process.
+
+Second, a defect. A defect is any time the output does not meet what the customer needs. A leave request approved late is a defect. A payslip with the wrong amount on it is a defect. It's not about blame. It's just the gap between what happened and what was needed.
+
+Third, and this is the big one, variation. Variation is the spread. It's the difference between your fastest and your slowest, your best and your worst. Low variation means predictable. High variation means chaos. And here is a subtle point that catches a lot of people out. Two teams can have exactly the same average, but if one is consistent and the other swings wildly, the consistent one is far better. The customer feels the swing, not the average.
+
+Where did this come from? Six Sigma was created at a company called Motorola, back in nineteen eighty-six. It was made famous in the nineteen nineties by General Electric, who credited it with saving them billions of dollars. The name itself comes from statistics. Sigma, the Greek letter, is the symbol for something called standard deviation, which is just a number that measures how spread out your results are. We'll meet it properly in a later episode. For now, hold on to this simple idea. A higher sigma process is a more consistent one, that makes fewer mistakes. A true six sigma process is astonishingly good. It produces only about three point four defects for every million chances to make one. That's the north star. You rarely reach it, but aiming for it drives real improvement.
+
+And why does any of this matter? Because mistakes cost money and trust. All that rework, all that waiting, all that fixing things that should have been right the first time, has a price. We call it the Cost of Poor Quality. And in most organisations, it is shockingly large, often fifteen to twenty-five percent of the cost of running the place. Six Sigma pays for itself by shrinking that cost.
+
+Let's gather the new words before we finish. A process is a series of steps turning inputs into outputs. A defect is an output that fails to meet the customer's requirement. Variation is how spread out, how inconsistent, the results are. Standard deviation, or sigma, is a number measuring that spread. And the Cost of Poor Quality is the total cost of doing things wrong.
+
+Now, a small task for you before the next episode. Write down three processes from your own work or your daily life. It could be your morning commute, closing a support ticket, or sending an invoice. For each one, ask yourself three questions. Who is the customer of this process? What would count as a defect? And is the process predictable, or does it vary a lot? Keep that note. One of these might become your very own improvement project later in the course.
+
+And finally, let's check it stuck. Three quick questions. I'll leave a little pause after each, so you can answer in your head first.
+
+Question one. In one sentence, what is Six Sigma trying to reduce? ... The answer: variation and defects in a process, using data.
+
+Question two. What is a defect? ... The answer: any output that doesn't meet the customer's requirement.
+
+Question three. Why do we care about variation, and not just the average? ... The answer: because customers want predictable results. High variation means unreliable, even when the average looks fine.
+
+That's episode one. You now know what Six Sigma is, and why it exists. In the next episode, we meet its partner, Lean, and we find out exactly where a Green Belt fits in. See you there.

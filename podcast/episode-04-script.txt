@@ -1,0 +1,27 @@
+Episode Four. Value, and the eight wastes.
+
+Welcome to Module One. So far we've talked about why Lean Six Sigma exists and the road we'll follow. Now we start training your eyes to do something that will change how you see your work forever. We're going to learn to see waste. And here's the thing about seeing waste: once you can do it, you can't switch it off.
+
+Lean begins by sorting every single activity into one of three buckets. The first bucket is value-added work. This is the work the customer would genuinely be willing to pay for, the work that actually moves the product or the service closer to what they want. Actually reviewing a leave request and making the decision, that's value-added. The second bucket is non-value-added work. This is pure waste, and the goal is to remove it. A leave request sitting in an inbox for two days, adding nothing, is non-value-added. The third bucket is the tricky one: necessary but non-value-added. The customer wouldn't pay for it, but you can't drop it yet, maybe because the law requires it. You can't delete these steps, but you can shrink them.
+
+Now, the wastes themselves. Back at Toyota, a man named Taiichi Ohno named seven types of waste. Later, as Lean spread into offices, people added an eighth, non-utilised talent. And there's a lovely way to remember all eight. They spell the word DOWNTIME.
+
+Let me walk you through them. D is for Defects, like a payslip with the wrong tax code, or a bug released to production. O is for Overproduction, like running a report that nobody reads, or building a feature no one asked for. W is for Waiting, like a leave request stuck because the manager is on holiday. N is for Non-utilised talent, like a skilled engineer who spends all day copying and pasting by hand. T is for Transportation, like a document emailed between five people just to collect signatures. I is for Inventory, like two hundred half-finished tickets piled up in a backlog. M is for Motion, like clicking through seven screens to find one piece of data. And E is for Excess processing, like three people re-checking the very same form, just in case. Defects, Overproduction, Waiting, Non-utilised talent, Transportation, Inventory, Motion, Excess processing. DOWNTIME.
+
+There's another memory word some people prefer, TIMWOODS. It's the same list in a different order. But DOWNTIME is handy, because the one people always forget is non-utilised talent, and DOWNTIME keeps it front and centre.
+
+Now here's the big insight, the one that really lands. In most office processes, the thing being worked on spends ninety-five percent or more of its time just waiting. Not being worked on. Waiting. The actual value-added work on a leave request might take ten minutes. But the request takes three days to clear, because of all the waiting, the hand-offs, and the re-checks in between. Lean goes straight after that gap. And one more word to keep: the Japanese word for waste is Muda.
+
+Let's gather today's terms. Every activity falls into one of three buckets: value-added, non-value-added, or necessary but non-value-added. The eight wastes spell DOWNTIME: Defects, Overproduction, Waiting, Non-utilised talent, Transportation, Inventory, Motion, and Excess processing. And Muda is simply the Japanese word for all of it, waste.
+
+Here's your task before next time. Take the leave-approval process, our running example, or one of your own. List out its steps. Beside each step, tag the type of waste, if there is one. Then make an estimate: of all the time a request takes from start to finish, how many minutes are actually value-added work? Divide that value-added time by the total time, and you get a number called Process Cycle Efficiency. Fair warning: most office processes come in under ten percent. It can be a shock.
+
+And now, three quick questions to check it stuck. I'll pause after each, so you can answer in your head first.
+
+Question one. Name the three activity buckets. ... Value-added, non-value-added, and necessary but non-value-added.
+
+Question two. What does DOWNTIME stand for? ... Defects, Overproduction, Waiting, Non-utilised talent, Transportation, Inventory, Motion, and Excess processing.
+
+Question three. In a typical office process, where does most of the time go? ... Into waiting, not into working.
+
+That's episode four. Next time, we meet the simplest Lean tool of all, five S and visual management, and how a tidy workspace quietly saves you time every single day. See you there.

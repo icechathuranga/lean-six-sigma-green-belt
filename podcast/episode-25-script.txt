@@ -1,0 +1,25 @@
+Episode Twenty-Five. Your capstone project, part one. Define, Measure, and Analyze.
+
+This is the episode where you stop listening and start doing. Because knowledge only becomes real skill when you run a project yourself. Over these last two episodes, you'll take one small, real process through all five steps of the road map, using the templates you've already met. So let's begin.
+
+First, the golden rule, and please take it to heart. Pick something small and real. A tiny process you can genuinely measure and change will always beat a grand idea you can never finish. Reduce the time to approve a leave request, or cut the errors in onboarding forms, those are perfect. Transform the whole company is not. Small and real wins every time.
+
+Now, step one, Define. Reach for two templates here: the project charter and the SIPOC, which lists your suppliers, inputs, process, outputs, and customers on a single page. In your charter, you write the business case, a problem statement with an actual number in it, and a SMART goal, which stands for Specific, Measurable, Achievable, Relevant, and Time-bound. Then you write your scope, what's in and what's out, your team, and your timeline. Next, capture the voice of the customer, and turn it into at least one Critical to Quality requirement with a target. Draw your SIPOC in roughly five to seven steps. And list your stakeholders, noting who supports the project and who might resist it. Your Define gate, the checkpoint that says you're ready to move on, is this: a charter, a Critical to Quality measure, a SIPOC, and your stakeholders engaged.
+
+Step two, Measure. The template here is the data collection plan. Start by drawing the detailed, as-is swimlane map, with a lane for each role, and tag every step as value-added, non-value-added, or necessary but non-value-added. Count your hand-offs. Write a crisp operational definition, which is an exact, agreed rule for how you'll measure your thing. Then write your data collection plan and go and gather a sample, aiming for somewhere between thirty and a hundred points, or whatever is realistic for you. Finally, compute your descriptive statistics, the mean, the median, and the standard deviation, and your baseline process capability against your specification. Your Measure gate is a clear, data-backed baseline statement. In plain words, you can now say how big the problem really is.
+
+Step three, Analyze. Here you've got several templates: the five whys, the fishbone, the Pareto, and the failure modes and effects analysis. Brainstorm all the possible causes onto a fishbone diagram, then drill down into the likely ones using the five whys. Build a Pareto chart of your defect or cause data to find the vital few that matter most. Then, wherever you can, test a suspected cause with actual data, a t-test, a scatter plot, or a clear comparison. And if you like, rank your risks with a failure modes and effects analysis. Your Analyze gate is the big one: a root cause, verified with data, written down in a single sentence.
+
+So let's gather the thread. In Define you write the charter and the SIPOC, capture the customer's voice, and engage your stakeholders. In Measure you map the process, define your measure exactly, gather real data, and state a baseline. And in Analyze you use the fishbone, the five whys, and the Pareto to find a root cause, and then you prove it.
+
+Here's your task, and it's a real one. Pick your process, and actually start. Write your charter, map it, measure your baseline, and work your way through to a verified root cause in one clear sentence. Take your time; the project itself may run on in the background for a while, and that's completely fine.
+
+And now, three questions, but these ones are about your own project. Pause, and answer honestly.
+
+Question one. Is the process you picked genuinely small and real, something you can measure and change? ... If it's a tiny, specific process rather than a grand ambition, you've chosen well.
+
+Question two. Have you passed your Measure gate, with a clear baseline statement backed by real data? ... If you can say how big the problem is, with a number, then yes.
+
+Question three. Have you passed your Analyze gate, with a root cause verified by data and written in a single sentence? ... If your root cause rests on evidence rather than opinion, you're ready for the second half.
+
+That's episode twenty-five. You've framed your problem, measured it, and found its root cause. Next time, in our final episode, you'll fix it, lock the gain in, and tell the before-and-after story. See you there.

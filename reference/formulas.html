@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Formulas</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar"><div class="wrap bar-in"><a class="brand" href="../index.html"><span class="belt"></span><span class="label"><b>LSS</b> Green Belt</span></a><div class="bar-prog"><div class="track"><div class="fill" id="fill"></div></div><div class="prog-txt" id="progTxt">0 / 26 weeks</div></div><details class="nav"><summary>☰ Contents</summary><div class="nav-menu"><h5>Course</h5><a href="../index.html">Home / curriculum</a><a href="../podcast.html">🎧 Podcast (audio)</a><h5>Lessons</h5><a href="../lessons/00-foundations.html">0 · Foundations</a><a href="../lessons/01-lean-basics.html">1 · Lean Basics</a><a href="../lessons/02-define.html">2 · Define</a><a href="../lessons/03-measure.html">3 · Measure</a><a href="../lessons/04-analyze.html">4 · Analyze</a><a href="../lessons/05-improve.html">5 · Improve</a><a href="../lessons/06-control.html">6 · Control</a><a href="../lessons/07-capstone.html">7 · Capstone Project</a><h5>Templates</h5><a href="../tools/project-charter.html">Project Charter</a><a href="../tools/sipoc.html">SIPOC</a><a href="../tools/data-collection-plan.html">Data Collection Plan</a><a href="../tools/5-whys.html">5 Whys</a><a href="../tools/fishbone.html">Fishbone Diagram</a><a href="../tools/fmea.html">FMEA</a><a href="../tools/pareto.html">Pareto Analysis</a><a href="../tools/control-plan.html">Control Plan</a><h5>Reference</h5><a href="../reference/dmaic-roadmap.html">DMAIC Roadmap</a><a href="../reference/lean-8-wastes.html">The 8 Wastes</a><a href="../reference/statistics-quick-reference.html">Statistics Reference</a><a href="../reference/formulas.html">Formulas</a><a href="../reference/glossary.html">Glossary</a><a href="../reference/resources.html">Resources</a><a href="../reference/datasets.html">Practice Datasets</a></div></details><button class="icon-btn" id="theme" title="Toggle light / dark" aria-label="Toggle theme">◐</button></div></header>
+<main class="wrap" id="main">
+<article class="prose"><a class="lead-back" href="../index.html">← Course curriculum</a><h1>Cheat Sheet — Formulas (with worked numbers)</h1>
+<blockquote><p>Every formula you'll use, each with a real example from the course datasets.</p></blockquote>
+<h3>Defects &amp; yield</h3>
+<ul><li><strong>DPO</strong> = defects ÷ (units × opportunities)</li><li><strong>DPMO</strong> = DPO × 1,000,000</li><li><strong>Yield</strong> = (1 − DPO) × 100%<ul><li><em>Example:</em> 23 defects, 1,200 units × 5 opp = 6,000 opp → DPO 0.00383 → <strong>DPMO 3,833</strong>, <strong>Yield 99.617%</strong>, ≈ <strong>4.17σ</strong>.</li></ul></li><li><strong>Rolled Throughput Yield (RTY)</strong> = y₁ × y₂ × … × yₙ<ul><li><em>Example:</em> 0.95 × 0.90 × 0.98 × 0.92 = <strong>0.771 → 77.1%</strong>.</li></ul></li></ul>
+<h3>Spread</h3>
+<ul><li><strong>Standard deviation</strong> σ = √( Σ(xᵢ − mean)² ÷ (n − 1) )  →  in a sheet just use <code>=STDEV()</code>.<ul><li><em>Example (ticket times):</em> mean <strong>11.6h</strong>, σ <strong>2.75h</strong>.</li></ul></li></ul>
+<h3>Process capability (needs spec limits from your CTQ)</h3>
+<ul><li><strong>Cp</strong> = (USL − LSL) ÷ (6σ)</li><li><strong>Cpk</strong> = min[ (USL − mean) ÷ 3σ , (mean − LSL) ÷ 3σ ]<ul><li><em>Example:</em> USL 20h, mean 11.6h, σ 2.75h → Cpk(upper) = (20 − 11.6)/(3×2.75) = <strong>1.02</strong> (marginal).</li></ul></li></ul>
+<h3>Takt &amp; efficiency (Lean)</h3>
+<ul><li><strong>Takt time</strong> = available work time ÷ customer demand<ul><li><em>Example:</em> 8 h ÷ 40 requests = <strong>12 min/request</strong>.</li></ul></li><li><strong>Process Cycle Efficiency</strong> = value-added time ÷ total lead time.</li></ul>
+<h3>Control chart limits — Individuals &amp; Moving Range (I-MR)</h3>
+<ul><li><strong>MR̄</strong> = average of |xᵢ − xᵢ₋₁|</li><li><strong>Individuals chart:</strong> UCL = x̄ + 2.66 × MR̄ ; LCL = x̄ − 2.66 × MR̄</li><li><strong>Moving-range chart:</strong> UCL = 3.267 × MR̄ ; LCL = 0<ul><li><em>Example (daily approval hrs):</em> x̄ <strong>6.3</strong>, MR̄ <strong>1.47</strong> → <strong>UCL 10.2, LCL 2.4</strong>. Day 18 (11.4h) is a <strong>special cause</strong>.</li></ul></li></ul>
+<p><em>(Constants 2.66 and 3.267 are the standard I-MR factors. For subgrouped X̄-R charts you'd use A₂, D₃, D₄ from a control-chart constants table.)</em></p>
+<h3>Hypothesis test (two averages)</h3>
+<ul><li>Spreadsheet: <code>=T.TEST(before, after, 2, 3)</code> → <strong>p-value</strong>. p &lt; 0.05 = significant.<ul><li><em>Example:</em> before mean 14.7h, after 11.7h, <strong>t ≈ 2.60 → p &lt; 0.05 → real improvement</strong>.</li></ul></li></ul></article>
+</main>
+<footer><div class="wrap"><p>Lean Six Sigma Green Belt — a self-study course. Work at ~3 hours a week; your progress saves in this browser. <a href="../index.html">Back to the curriculum</a>.</p></div></footer>
+<script>window.LSS_PAGE={"href": "reference/formulas.html", "title": "Formulas"};</script>
+<script src="../assets/app.js"></script>
+</body>
+</html>

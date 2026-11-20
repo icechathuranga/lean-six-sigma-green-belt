@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Practice Datasets</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar"><div class="wrap bar-in"><a class="brand" href="../index.html"><span class="belt"></span><span class="label"><b>LSS</b> Green Belt</span></a><div class="bar-prog"><div class="track"><div class="fill" id="fill"></div></div><div class="prog-txt" id="progTxt">0 / 26 weeks</div></div><details class="nav"><summary>☰ Contents</summary><div class="nav-menu"><h5>Course</h5><a href="../index.html">Home / curriculum</a><a href="../podcast.html">🎧 Podcast (audio)</a><h5>Lessons</h5><a href="../lessons/00-foundations.html">0 · Foundations</a><a href="../lessons/01-lean-basics.html">1 · Lean Basics</a><a href="../lessons/02-define.html">2 · Define</a><a href="../lessons/03-measure.html">3 · Measure</a><a href="../lessons/04-analyze.html">4 · Analyze</a><a href="../lessons/05-improve.html">5 · Improve</a><a href="../lessons/06-control.html">6 · Control</a><a href="../lessons/07-capstone.html">7 · Capstone Project</a><h5>Templates</h5><a href="../tools/project-charter.html">Project Charter</a><a href="../tools/sipoc.html">SIPOC</a><a href="../tools/data-collection-plan.html">Data Collection Plan</a><a href="../tools/5-whys.html">5 Whys</a><a href="../tools/fishbone.html">Fishbone Diagram</a><a href="../tools/fmea.html">FMEA</a><a href="../tools/pareto.html">Pareto Analysis</a><a href="../tools/control-plan.html">Control Plan</a><h5>Reference</h5><a href="../reference/dmaic-roadmap.html">DMAIC Roadmap</a><a href="../reference/lean-8-wastes.html">The 8 Wastes</a><a href="../reference/statistics-quick-reference.html">Statistics Reference</a><a href="../reference/formulas.html">Formulas</a><a href="../reference/glossary.html">Glossary</a><a href="../reference/resources.html">Resources</a><a href="../reference/datasets.html">Practice Datasets</a></div></details><button class="icon-btn" id="theme" title="Toggle light / dark" aria-label="Toggle theme">◐</button></div></header>
+<main class="wrap" id="main">
+<article class="prose"><a class="lead-back" href="../index.html">← Course curriculum</a><h1>Practice Datasets</h1>
+<p>Small, realistic CSV files used in the course exercises. Open them in Google Sheets, Excel, or LibreOffice Calc. The numbers are generated so the answer keys below are correct.</p>
+<div class="table-wrap"><table><thead><tr><th>File</th><th>Used in</th><th>What's inside</th><th>Key answers (so you can check yourself)</th></tr></thead><tbody><tr><td><code>ticket-resolution-times.csv</code></td><td>Module 3, Ep. 14–15</td><td>100 support tickets, resolution hours, team</td><td>mean ≈ <strong>11.6h</strong>, median ≈ 11.6h, σ ≈ <strong>2.75h</strong>, range ≈ 14h. With SLA/USL = 20h → <strong>Cpk(upper) ≈ 1.02</strong></td></tr><tr><td><code>onboarding-defects.csv</code></td><td>Module 4, Ep. 17</td><td>7 onboarding defect types + counts</td><td>Sorted: Missing signature 47, Wrong tax code 29… <strong>top 2 = 58%</strong> of all defects (the "vital few")</td></tr><tr><td><code>cycle-time-before-after.csv</code></td><td>Module 4, Ep. 18</td><td>A process time, 30 "before" vs 30 "after"</td><td>before mean ≈ <strong>14.7h</strong>, after ≈ <strong>11.7h</strong> (~20% faster); 2-sample t ≈ <strong>2.60 → p &lt; 0.05, significant</strong></td></tr><tr><td><code>daily-approval-time.csv</code></td><td>Module 6, Ep. 23</td><td>25 days of hours-to-approve</td><td>I-MR: CL <strong>6.3h</strong>, UCL <strong>10.2h</strong>, LCL <strong>2.4h</strong>. <strong>Day 18 (11.4h) is out of control</strong> = special cause</td></tr></tbody></table></div>
+<h3>Handy spreadsheet formulas</h3>
+<ul><li>Average: <code>=AVERAGE(B2:B101)</code> · Median: <code>=MEDIAN(...)</code> · Std dev: <code>=STDEV(...)</code></li><li>Cpk(upper): <code>=(20-AVERAGE(range))/(3*STDEV(range))</code></li><li>Two-sample t-test p-value: <code>=T.TEST(beforeRange, afterRange, 2, 3)</code></li><li>Moving range: in C3 put <code>=ABS(B3-B2)</code> and fill down; then <code>=AVERAGE(C3:C26)</code> for MR̄.</li></ul>
+<blockquote><p>Want more or different practice data (bigger samples, a messier set to clean, a recruitment-funnel file)? Just ask and more can be generated.</p></blockquote><h3>Download the files</h3><ul><li><a href="../datasets/ticket-resolution-times.csv">ticket-resolution-times.csv</a></li><li><a href="../datasets/onboarding-defects.csv">onboarding-defects.csv</a></li><li><a href="../datasets/cycle-time-before-after.csv">cycle-time-before-after.csv</a></li><li><a href="../datasets/daily-approval-time.csv">daily-approval-time.csv</a></li></ul></article>
+</main>
+<footer><div class="wrap"><p>Lean Six Sigma Green Belt — a self-study course. Work at ~3 hours a week; your progress saves in this browser. <a href="../index.html">Back to the curriculum</a>.</p></div></footer>
+<script>window.LSS_PAGE={"href": "reference/datasets.html", "title": "Practice Datasets"};</script>
+<script src="../assets/app.js"></script>
+</body>
+</html>

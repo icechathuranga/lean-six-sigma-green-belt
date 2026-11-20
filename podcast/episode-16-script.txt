@@ -1,0 +1,23 @@
+Episode Sixteen. Finding the root cause: the five whys, and the fishbone.
+
+Welcome to Module Four, Analyze, where Six Sigma pulls ahead of plain guesswork. Analyze answers a single question, what is the real root cause? A root cause is the deepest reason a problem keeps happening. Fix it, and the problem stops coming back for good. A symptom, by contrast, is just what you see on the surface. If you only ever treat symptoms, say by chasing managers harder to approve things, you get temporary relief, and then the trouble returns. Fix the root cause, and the change lasts. This episode gives you two friendly tools for digging down to it.
+
+The first is the five whys, and it's as simple as it sounds. You ask why about five times over, each answer becoming the next question, until you reach something you can actually do something about. Let me walk the real example. Leave approvals are late. Why? Because managers approve in batches, just once a week. Why only once a week? Because they don't know a request is waiting. Why don't they know? Because no notification is sent when a request arrives. Why not? Because the system only sends a weekly digest email. And why is that? Because it was configured that way years ago, and simply never revisited. There it is. That last answer is the root cause, and notice how wonderfully fixable it is. You've travelled from a vague complaint all the way to a concrete setting someone can change.
+
+A warning comes with the tool, though. The five whys is only as good as your knowledge. If you're not careful, it quietly turns into the five opinions, a chain of plausible guesses. So wherever you can, verify the links with actual data.
+
+The second tool is the fishbone diagram, also known as the Ishikawa, or cause-and-effect, diagram. It's a picture that gathers up all the possible causes of a problem before you spend money testing any of them. You draw a long horizontal arrow pointing at the problem, which sits where the fish's head would be. Then off that spine you draw branches, the bones, and each bone is a category of cause. A popular set of categories is remembered as the six M's, because each one starts with the letter M. They are Man, meaning people; Machine, meaning equipment and systems; Method, meaning the process itself; Material, meaning the inputs; Measurement; and Mother Nature, meaning the environment. For office work, people often swap in categories like people, process, technology, policy, environment, and measurement. Under each branch you brainstorm every cause you can think of. The fishbone proves nothing on its own, but it does something vital, it stops you overlooking a whole category of cause before you move on to the data.
+
+Let's gather the words. A root cause is the deepest fixable reason a problem happens, while a symptom is only the surface sign. The five whys is repeatedly asking why to drill from the symptom down to the root cause. The fishbone, also called the Ishikawa or cause-and-effect diagram, organises possible causes by category. And the six M's, Man, Machine, Method, Material, Measurement, and Mother Nature, are a handy checklist of those categories.
+
+Here's your task before the next episode. Open the five whys template and the fishbone template in your templates folder. Run a five whys on your project's problem. Then build a fishbone with at least two possible causes under each of four to six categories. Finally, circle the two or three causes you most suspect, those are the hypotheses you'll put to the test next.
+
+And now three quick questions to check it stuck. I'll pause after each, so you can answer in your head first.
+
+Question one. What's the difference between a symptom and a root cause? ... The answer: a symptom is the surface sign, the root cause is the deepest fixable reason.
+
+Question two. What are the six M's for? ... The answer: they're categories that make sure a fishbone covers every type of cause.
+
+Question three. What's the risk of the five whys? ... The answer: it can become the five opinions if you don't check the chain against data.
+
+That's episode sixteen. Next time, we bring data to our suspected causes with the single most useful chart in all of quality, the Pareto. See you there.

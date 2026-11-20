@@ -1,0 +1,25 @@
+Episode Two. What is Lean, and where does a Green Belt fit in?
+
+In the last episode we met Six Sigma, the fight against variation. Now let's meet its partner, Lean. If Six Sigma is about making a process consistent, Lean is about making it fast, and free of waste. Put the two together and you get Lean Six Sigma: a process that is both reliable and quick.
+
+Lean came from Japan, from something called the Toyota Production System. Its core idea is beautifully simple. Look at everything you do through the eyes of the customer, and ask one question. Would the customer be willing to pay for this step? If the answer is yes, that step adds value. If the answer is no, that step is waste, and waste should be removed. Waiting, redoing work, chasing approvals, hunting for information... all of it is waste. We'll spend a whole module learning to see it.
+
+Now let's talk about belts. Lean Six Sigma borrows the idea from martial arts. Your belt shows your level of training.
+
+A White Belt knows the basic vocabulary, just a few hours of learning. A Yellow Belt understands the five steps, and helps out on projects. A Green Belt, and this is you, can lead a small improvement project part-time, alongside a normal job. A Green Belt knows the core tools, and some basic statistics. A Black Belt is a full-time improvement expert, who leads bigger, harder projects and coaches the Green Belts. And a Master Black Belt trains the Black Belts, and sets the strategy.
+
+Here's the encouraging part. A Green Belt is the workhorse of improvement, and you do not need to be a statistician. What you need is to know the road map, to pick the right tool at the right moment, and to work well with people. Because most improvement, honestly, is about people and process, not about mathematics.
+
+Let's collect the key words. Lean is a method focused on removing waste and improving speed, and it came from the Toyota Production System. A step is value-added if the customer would be willing to pay for it. Anything else is waste. And a belt is simply a level of training: white, yellow, green, black, and master black.
+
+Here's your task before the next episode. Take one of the processes you listed last time. Write out its steps, roughly. Then, beside each step, write the letter V if it adds value, or the letter W if it's waste. Don't worry about getting it perfect. Just notice how many steps are actually waste. Most people are genuinely surprised by how many of them there are.
+
+And now, three quick questions to check it stuck. I'll pause after each, so you can answer in your head first.
+
+Question one. Lean fights one thing, and Six Sigma fights another. What are they? ... Lean fights waste. Six Sigma fights variation.
+
+Question two. What is the simple test for whether a step adds value? ... Would the customer be willing to pay for it?
+
+Question three. What can a Green Belt do? ... Lead a small improvement project, part-time, using the core tools and some basic statistics.
+
+That's episode two. You now know what Lean is, and where you're heading. Next time, we lay out the whole road map, the five steps called DMAIC, and we learn how to put a number on just how good a process really is. See you there.

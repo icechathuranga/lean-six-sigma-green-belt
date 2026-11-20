@@ -1,0 +1,27 @@
+Episode Twenty-Four. Sustaining the gain, handing over, and closing the project.
+
+You've improved the process, and you've built the monitoring. This final stretch is about two things: making the improvement permanent and owned by someone else, and then closing the project cleanly.
+
+Start by handing the process back to its owner. The process owner, and that's someone other than you, must take ownership of the control plan, the standard work, and the monitoring chart from here on. So walk them through it properly. Make sure they can read the control chart for themselves, and that they know exactly what the reaction plan says to do when a point goes out of range. Remember, your job as a Green Belt was to improve the process and then hand it over. It was never to babysit it forever.
+
+Next, confirm the gain with data. Once the change has settled in, re-measure the process and compare it against your original baseline. Re-run your process capability, and ideally your hypothesis test too. Then state the result plainly, in numbers, not adjectives. Something like this: on-time decisions rose from sixty-two percent to ninety-six percent; the mean decision time fell from two point eight days to under a day; and the p-value came out below zero point zero five, so the change is statistically significant. That's a result you can stand behind.
+
+Wherever you can, translate the win into money or value. Even rough figures do the trick, something like, this saves about fifteen staff-hours a week and prevents around forty complaints a month. Numbers like that make the win real to leadership, and they make it far easier to get support for your next project.
+
+Then document and share, and here's a lovely idea called replication. Write a short closure summary: the problem, the root cause, the solution, the before-and-after results, and the control plan. Then ask one powerful question. Can this same fix be copied to similar processes elsewhere? Very often, the biggest payoff of a whole project isn't the original fix at all. It's replicating that fix across other teams who have the very same problem.
+
+Finally, celebrate and close. Thank the team, because they did the work with you. Record the lessons learned, the things you'd do differently next time. And formally close the project at a final tollgate with your sponsor, the checkpoint that ends the phase. And then? You go and find the next problem. That loop, repeated forever, is exactly what continuous improvement means.
+
+Let's gather the words. The hand-off, or ownership transfer, is when the process owner takes over the control plan and the monitoring. Confirming the gain is re-measuring after the change to prove the improvement actually held. The closure summary is your short write-up of the problem, cause, fix, results, and controls. Replication is copying a proven fix to other similar processes. And lessons learned are simply what you'd do differently next time.
+
+Here's your task. Write a one-page closure summary for your project, even a practice one. Walk it through in order: the problem, then the baseline, then the root cause, then the solution, then the after-results, then the control plan, and finally who owns it now. And list one place where this fix could be replicated. This little document is the deliverable that proves you can do what a Green Belt does.
+
+And now, three quick questions. Pause after each.
+
+Question one. Who owns the process after the project closes? ... The process owner, not the Green Belt.
+
+Question two. How do you prove the gain actually held? ... You re-measure and compare against the baseline, using process capability and a hypothesis test.
+
+Question three. What is replication? ... Copying a proven fix to other similar processes, for extra payoff.
+
+That's episode twenty-four, and with it you've completed all five steps of the road map. Next time, everything comes together, as you begin your own capstone project. See you there.

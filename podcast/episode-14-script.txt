@@ -1,0 +1,31 @@
+Episode Fourteen. Descriptive statistics: the centre, and the spread.
+
+Now the gentle statistics begin. Don't tense up. The goal is modest, to take a big pile of numbers and sum it up with a few honest figures. Open the ticket resolution times file in your datasets folder, a hundred support tickets, each with the hours it took to resolve.
+
+There are two questions we ask of any pile of numbers. Where's the middle? And how spread out is it? Let's take the middle first.
+
+The most familiar measure of the middle is the mean, which is just the average. Add up all the values, and divide by how many there are. For our hundred tickets, the mean comes out at about eleven point six hours. Your spreadsheet's average function does it in a blink.
+
+The second measure of the middle is the median, the value smack in the middle when you line them all up in order. For our file, the median is also about eleven point six hours. And here's a useful little signal. When the mean and the median sit close together, as they do here, your data is fairly symmetric, nicely balanced. But when the mean gets dragged well above the median, that tells you a few unusually large values, a few outliers, are pulling the average upward. The third measure is the mode, simply the most common value, which is handy mainly for categories.
+
+Now the more important half, the spread, because spread is the very heart of Six Sigma. The crude measure of spread is the range, the largest value minus the smallest. In our file the biggest is eighteen point one hours and the smallest is four point one, so the range is fourteen hours. It's simple, but fragile, because a single freak value swings it wildly.
+
+The real workhorse is the standard deviation, the number we write with the Greek letter sigma. It measures the typical distance of a value from the mean, how far, on average, your numbers stray. For our tickets, the standard deviation is about two point seven five hours, and your spreadsheet has a function that hands it to you directly. This is the number Six Sigma lives on. A smaller standard deviation means a more consistent, more predictable process, and that is better. You'll also meet variance, which is just the standard deviation multiplied by itself; it's the standard deviation, though, that you actually report.
+
+Why does spread matter even more than the average? Picture two teams that both average twelve hours. Team A has a standard deviation of one hour; Team B's is six hours. Team A is reliable. Team B is a lottery. The customer doesn't feel the average, the customer feels the spread.
+
+One last idea ties it all together. Many natural measures follow a shape called the normal distribution, the famous bell curve, high in the middle and tailing off on both sides. For a bell curve there's a beautiful rule of thumb. About sixty-eight percent of all the values fall within one standard deviation of the mean. About ninety-five percent fall within two standard deviations. And about ninety-nine point seven percent fall within three. That sixty-eight, ninety-five, ninety-nine point seven pattern is why the standard deviation is so powerful, it actually predicts how often you'll land far from your target.
+
+Let's gather the words. The mean, the median, and the mode are three measures of the centre. The range is the largest minus the smallest, a crude measure of spread. The standard deviation, our sigma, is the typical distance from the mean, and it's the key spread measure. Variance is the standard deviation squared. An outlier is a value sitting far from the rest. And the normal distribution, the bell curve, is that common symmetric shape, with roughly sixty-eight, ninety-five, and ninety-nine point seven percent of values within one, two, and three standard deviations.
+
+Here's your task before the next episode. In the ticket resolution times file, use formulas to compute the mean, the median, the range, and the standard deviation. Then build a histogram, charting the counts in buckets of about two hours. Does it look roughly bell-shaped? Where does most of the data sit? Note anything that surprises you. You should land near a mean and median of eleven point six, and a standard deviation of about two point seven five.
+
+And now three quick questions to check it stuck. I'll pause after each, so you can answer in your head first.
+
+Question one. Which single statistic best captures consistency? ... The answer: the standard deviation, our sigma.
+
+Question two. The mean is fifty and the median is twenty. What does that tell you? ... The answer: the data is skewed, a few large outliers are pulling the mean up.
+
+Question three. Roughly what share of a bell curve sits within two standard deviations of the mean? ... The answer: about ninety-five percent.
+
+That's episode fourteen. Next time, we ask two sharp questions, can you actually trust your measurements, and exactly how good is your process today? See you there.

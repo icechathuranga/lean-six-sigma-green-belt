@@ -1,0 +1,23 @@
+Episode Seven. The Voice of the Customer, and Critical to Quality.
+
+Welcome to Module Two, which is all about Define, the very first step of our road map. Define has one job: to take a vague complaint, something like "leave approvals are too slow", and turn it into a clear, scoped, agreed project. And a sloppy Define can sink the whole thing, so we're going to take four episodes over it. Let's begin where everything in Six Sigma begins: with the customer.
+
+The customer is simply the person who receives the output of your process, and judges it. For leave approvals, the customer is the employee waiting for an answer, and arguably their manager and the HR team too. Now, here's the discipline. Instead of assuming you know what the customer wants, you go and gather it, for real. We call that the Voice of the Customer. You gather it through surveys, through interviews, through complaints, through support tickets. And the Voice of the Customer is usually messy and vague. Someone says, "I never know if my leave is actually approved." That's a feeling, not a measurement. Your job is to translate that feeling into something you can actually measure.
+
+That translation has a name. It's called a Critical to Quality requirement, and it has three parts. First, the need, taken from the Voice of the Customer: "I want a quick, clear decision." Second, the measurable characteristic, the thing you'll actually put a number on: in this case, the time from submitting the request to getting a decision. And third, the target: a decision within one working day. Put those three parts together, and the vague voice "approvals are slow" becomes something crisp and sharp: ninety-five percent of leave requests get a decision within eight working hours. Do you hear the difference? Now it's measurable. And once something is measurable, it becomes improvable.
+
+There's a handy tool for doing this translation, called the Critical to Quality tree. You start with the broad need on the left. Then you branch out into the drivers behind that need. Then you branch once more, on the right, into specific, measurable requirements. It takes a fuzzy wish and turns it, branch by branch, into something concrete.
+
+Let's gather today's terms. The customer is whoever receives and judges the output of a process. The Voice of the Customer is the raw, gathered statements of what those customers actually need. A Critical to Quality requirement takes one of those needs and turns it into a measurable characteristic with a clear target. And the Critical to Quality tree is the diagram that helps you get from the broad need to the specific requirement.
+
+Here's your task before next time. For the process you've chosen, write down three real or likely Voice of the Customer statements, and quote them in the customer's own words. Then translate each one into a Critical to Quality requirement, with a measurable characteristic and a target. You'll reuse these soon, when we build the fuller project document.
+
+And now, three quick questions to check it stuck. I'll pause after each.
+
+Question one. Who is the customer of a process? ... Whoever receives and judges its output.
+
+Question two. What does a Critical to Quality requirement add to a Voice of the Customer statement? ... A measurable characteristic, and a target or spec.
+
+Question three. Turn "the payslip is often wrong" into a Critical to Quality requirement. ... For example: ninety-nine point five percent or more of payslips are error-free each month.
+
+That's episode seven. Next time, we write the single most important document in all of Define, the one-page project charter that stops a project drifting. See you there.

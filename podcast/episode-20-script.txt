@@ -1,0 +1,33 @@
+Episode Twenty. Generating and choosing solutions.
+
+By now you've done the patient detective work of the earlier modules, and you've got a verified root cause in your hands. Maybe it's something like this: no notification is sent when a leave request arrives, so it simply sits there, unseen. Improve is the part where you design the fix. And it really is the fun part. But it comes with one golden piece of discipline. Do not fall in love with your first idea. Generate several, choose well, and test before you commit.
+
+So let's start with generating ideas, and here the rule is quantity first, judgement later. The more ideas you put on the table, the better your final choice is likely to be, because the first idea is rarely the best one.
+
+The classic tool is brainstorming. You get the team together and you throw out ideas with no criticism at all. Wild ideas are welcome. Nothing gets shot down in the moment, because judgement kills the flow. More ideas lead to a better final choice.
+
+When you end up with thirty sticky notes covering the wall, you reach for an affinity diagram. That simply means grouping those notes into natural themes, so that patterns start to appear out of the mess.
+
+A third source is benchmarking. Look at how other people solved a similar problem, other teams, other companies, even other industries, and borrow shamelessly. There's no prize for inventing everything from scratch.
+
+And here's a playful one, the anti-solution trick. Ask the opposite question: how could we make this process worse? Then reverse each answer. It's a surprisingly good way to unlock fresh ideas when the room goes quiet.
+
+Now, choosing between all those ideas. The one thing you must not do is pick by the loudest voice. Use a simple tool instead. The main one is the impact and effort matrix. You draw two axes. One is how much impact an idea would have, that is, how much benefit. The other is how much effort it would take, that is, the cost or difficulty. Every idea lands somewhere on that grid. The gold you're hunting for sits in one corner: high impact and low effort. Those are the quick wins, and you do them first. High impact but high effort are real projects for later. And the low impact ideas, you simply drop.
+
+For the tougher calls, there's a weighted version called the solution selection matrix. You score each idea against a handful of weighted criteria, things like impact, cost, time, risk, and ease, and then you total the scores. The numbers help the decision stay honest.
+
+Whatever you choose, remember the test of a genuinely good fix. It removes the root cause, it's feasible, and the team will actually adopt it. An elegant solution that nobody ever uses is worth nothing at all.
+
+Let's gather the new words. Brainstorming, the affinity diagram, and benchmarking are all ways to generate and organise ideas. The impact and effort matrix plots ideas by benefit against cost to find your quick wins. A quick win is a high-impact, low-effort improvement that you do first. And the solution selection matrix is a weighted scoring of options against criteria.
+
+Now your task before the next episode. Brainstorm at least eight possible solutions to your own root cause, alone or with colleagues. Plot them on an impact and effort grid, and you can just draw four quadrants on a sheet of paper. Pick one or two quick wins to pilot. And write down, in a sentence or two, exactly why you chose them.
+
+And now three quick questions to check it stuck. I'll pause after each, so you can answer in your head first.
+
+Question one. Why generate many solutions before choosing one? ... Because more options lead to a better final choice, and the first idea is rarely the best.
+
+Question two. Which corner of the impact and effort matrix do you do first? ... High impact and low effort, the quick wins.
+
+Question three. What makes a solution actually good? ... It removes the root cause, it's feasible, and people will genuinely adopt it.
+
+That's episode twenty. You can now generate a rich set of fixes and choose between them deliberately. Next time, we look at making mistakes impossible, and at testing your fix safely before you let it loose. See you there.

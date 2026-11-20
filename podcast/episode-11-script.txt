@@ -1,0 +1,25 @@
+Episode Eleven. Mapping the process in detail, and finding the value.
+
+Back in Define, you drew a simple, high-level sketch of your process, the seven-step overview that showed suppliers, inputs, the process, outputs, and customers. That was the view from the aeroplane. Now we come down to ground level and draw the detailed process map, a proper flowchart that shows every real step, every decision, and every hand-off.
+
+There's a small visual language for this, and it's worth knowing. An oval marks where the process starts or ends. A rectangle is a step, an action, something actually being done. A diamond is a decision, a fork in the road with a yes or a no coming out of it. And an arrow simply shows the flow, where the work goes next. With just those four shapes you can draw almost any process on earth.
+
+Two upgrades turn an ordinary flowchart into a proper Six Sigma map. The first is swimlanes. Picture horizontal lanes running across the page, one lane for each person or role involved, and you place each step in the lane of whoever does it. Now something powerful happens. Every time an arrow crosses from one lane into another, that's a hand-off, work passing from one pair of hands to the next. And hand-offs are exactly where delay and error love to hide, because that's where things get dropped, forgotten, or misunderstood.
+
+The second upgrade is value tagging. Remember the three buckets from Module One. A step is value-added if the customer would happily pay for it. A step is non-value-added if it's pure waste, like a request sitting untouched in an inbox. And a step is necessary but non-value-added if the customer wouldn't pay for it, yet you can't drop it, perhaps a legally required check. Go through your map and tag every single step as one of those three. Then count them up. When you discover that seventy percent of your steps are waste or merely necessary, the map has just told you precisely where to hunt.
+
+One warning, and it's the most important sentence in this episode. Beginners map the process as they imagine it, sitting at their desk. Always map it as it really is, by walking through it in person. The Japanese word for this is gemba, which means the real place, the actual spot where the work happens. A Gemba walk is simply going to see the true process with your own eyes. The real thing is always messier than the official version, and that mess is your opportunity.
+
+Let's gather the words. A process map, or flowchart, is a detailed step-by-step picture built from standard shapes. A swimlane is a lane for each role, and the crossings between lanes reveal your hand-offs. A hand-off is work passing between people, a hotspot for delay and error. And a Gemba walk is going to the real workplace to see how the work truly happens, not how you imagine it.
+
+Now a task for you before the next episode. Draw the as-is swimlane map of your own process, on paper or in any drawing tool you like. Mark each step as value-added, non-value-added, or necessary but non-value-added. Circle every hand-off. Then count three things. How many steps are there in total? How many hand-offs? And how many of the steps are waste? Those three numbers go straight into your Measure findings.
+
+And now three quick questions to check it stuck. I'll leave a little pause after each, so you can answer in your head first.
+
+Question one. What does a diamond mean on a flowchart? ... The answer: a decision point, a yes or no fork.
+
+Question two. Why do hand-offs matter? ... The answer: they are hotspots for delay and error, where work gets dropped or misunderstood.
+
+Question three. What is a Gemba walk? ... The answer: going to see the real work as it actually happens, not as you imagine it.
+
+That's episode eleven. Next time, we look at the different types of data you can collect, and the surprisingly important art of defining exactly what you're measuring. See you there.

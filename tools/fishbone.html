@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Fishbone Diagram · Template</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar"><div class="wrap bar-in"><a class="brand" href="../index.html"><span class="belt"></span><span class="label"><b>LSS</b> Green Belt</span></a><div class="bar-prog"><div class="track"><div class="fill" id="fill"></div></div><div class="prog-txt" id="progTxt">0 / 26 weeks</div></div><details class="nav"><summary>☰ Contents</summary><div class="nav-menu"><h5>Course</h5><a href="../index.html">Home / curriculum</a><a href="../podcast.html">🎧 Podcast (audio)</a><h5>Lessons</h5><a href="../lessons/00-foundations.html">0 · Foundations</a><a href="../lessons/01-lean-basics.html">1 · Lean Basics</a><a href="../lessons/02-define.html">2 · Define</a><a href="../lessons/03-measure.html">3 · Measure</a><a href="../lessons/04-analyze.html">4 · Analyze</a><a href="../lessons/05-improve.html">5 · Improve</a><a href="../lessons/06-control.html">6 · Control</a><a href="../lessons/07-capstone.html">7 · Capstone Project</a><h5>Templates</h5><a href="../tools/project-charter.html">Project Charter</a><a href="../tools/sipoc.html">SIPOC</a><a href="../tools/data-collection-plan.html">Data Collection Plan</a><a href="../tools/5-whys.html">5 Whys</a><a href="../tools/fishbone.html">Fishbone Diagram</a><a href="../tools/fmea.html">FMEA</a><a href="../tools/pareto.html">Pareto Analysis</a><a href="../tools/control-plan.html">Control Plan</a><h5>Reference</h5><a href="../reference/dmaic-roadmap.html">DMAIC Roadmap</a><a href="../reference/lean-8-wastes.html">The 8 Wastes</a><a href="../reference/statistics-quick-reference.html">Statistics Reference</a><a href="../reference/formulas.html">Formulas</a><a href="../reference/glossary.html">Glossary</a><a href="../reference/resources.html">Resources</a><a href="../reference/datasets.html">Practice Datasets</a></div></details><button class="icon-btn" id="theme" title="Toggle light / dark" aria-label="Toggle theme">◐</button></div></header>
+<main class="wrap" id="main">
+<article class="prose"><a class="lead-back" href="../index.html">← Course curriculum</a><h1>Fishbone (Ishikawa) Diagram — [Problem]</h1>
+<blockquote><p>Covered in Module 4, Episode 16. Organise ALL possible causes by category before testing them. It doesn't prove a cause — it stops you overlooking a category.</p></blockquote>
+<p><strong>Problem (the "fish head"):</strong> ________________________________________</p>
+<p>Brainstorm causes under each branch. Use the <strong>6 Ms</strong> (manufacturing) or the office set (People / Process / Technology / Policy / Environment / Measurement).</p>
+<pre><code>                People              Process             Technology
+                  \                   |                   /
+                   \   cause          | cause            / cause
+                    \  cause          | cause           /  cause
+                     \________________|________________/
+                                                        &gt;---&gt; [ PROBLEM ]
+                     /________________|________________\
+                    /  cause          | cause           \  cause
+                   /   cause          | cause            \ cause
+                  /                   |                   \
+              Policy             Environment           Measurement</code></pre>
+<div class="table-wrap"><table><thead><tr><th>Category</th><th>Possible causes (brainstorm freely)</th></tr></thead><tbody><tr><td>People (Man)</td><td></td></tr><tr><td>Process (Method)</td><td></td></tr><tr><td>Technology (Machine)</td><td></td></tr><tr><td>Materials / Inputs</td><td></td></tr><tr><td>Measurement</td><td></td></tr><tr><td>Environment / Policy</td><td></td></tr></tbody></table></div>
+<p><strong>Top 2–3 suspected causes to test with data:</strong> 1. 2. 3.</p></article>
+</main>
+<footer><div class="wrap"><p>Lean Six Sigma Green Belt — a self-study course. Work at ~3 hours a week; your progress saves in this browser. <a href="../index.html">Back to the curriculum</a>.</p></div></footer>
+<script>window.LSS_PAGE={"href": "tools/fishbone.html", "title": "Fishbone Diagram"};</script>
+<script src="../assets/app.js"></script>
+</body>
+</html>

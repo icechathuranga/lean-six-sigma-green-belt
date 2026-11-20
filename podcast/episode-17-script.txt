@@ -1,0 +1,25 @@
+Episode Seventeen. The Pareto chart, and seeing your data.
+
+Last time we brainstormed possible causes. Now we bring data to them, and we start with the single most useful chart in all of quality, the Pareto chart.
+
+Behind it sits the Pareto principle, which you may know as the eighty-twenty rule. It says that most of a problem comes from just a few of its causes. A small handful of culprits does most of the damage. A Pareto chart puts that on display. It's a bar chart of your causes, sorted tallest first, with a line running across the top that adds them up as you go, the cumulative total. In one glance it separates what we call the vital few, the causes genuinely worth fixing, from the trivial many, the ones you can safely leave alone for now.
+
+Let me make it concrete with real figures. Open the onboarding defects file in your datasets folder, which lists types of onboarding paperwork errors and how often each one occurred. Sort them tallest first, and here's what you see. Missing signature tops the list with forty-seven defects, which alone is about thirty-six percent of the total. Next, wrong tax code, with twenty-nine; add that to the first and you're already at about fifty-eight percent. Then incomplete bank details, twenty-one, taking the running total to about seventy-five percent. After that the numbers tail off, missing identity copy at fourteen, which brings the running total to about eighty-five percent, then wrong start date at nine, about ninety-two percent, an email address typo at six, about ninety-seven percent, and a missing emergency contact at just four, which finally closes the cumulative line at one hundred percent.
+
+Look at what that tells you. The top two causes together, missing signature and wrong tax code, account for about fifty-eight percent of every defect. Fix just those two and you've wiped out more than half the problem, which is far smarter than spreading your effort thinly and evenly across all seven. That's the Pareto chart earning its keep.
+
+A Pareto isn't your only picture, though. A few other everyday graphs each answer a particular question. A histogram shows you the shape and spread of a single measure, is it a tidy bell, is it skewed, does it have two humps? A box plot lets you compare the spread across several groups at a glance, say resolution time team by team. A scatter plot asks whether two things are related, for instance does resolution time climb as a ticket gets older? When points drift together like that, it hints at correlation. And a run chart, or time series, simply plots a measure over time, to show whether it's trending or holding steady.
+
+Let's gather the words. The Pareto chart, built on the Pareto principle, the eighty-twenty rule, says most of the effect comes from a few causes, and it's a sorted bar chart with a cumulative line. The vital few are that handful of big causes, as against the trivial many that make up the rest. The histogram, the box plot, the scatter plot, and the run chart are your graphs for shape, group comparison, relationship, and trend. And correlation is two things moving together, though, and hold on to this, moving together is not yet proof that one causes the other.
+
+Here's your task before the next episode. Build a Pareto chart from the onboarding defects file. Sort the counts from largest down, add a running cumulative percentage column, and chart the bars together with that line. Name your vital few. Then open the Pareto template and do the very same for your own project's defect counts.
+
+And now three quick questions to check it stuck. I'll pause after each, so you can answer in your head first.
+
+Question one. What does a Pareto chart help you decide? ... The answer: which few causes to tackle first, the vital few.
+
+Question two. Which graph shows the relationship between two variables? ... The answer: a scatter plot.
+
+Question three. The top three of ten causes make up eighty-five percent of the defects. What do you do? ... The answer: focus your effort on those three, and leave the rest for now.
+
+That's episode seventeen. Next time, we answer a question that scares beginners but is really quite simple, is an improvement real, or just random luck? See you there.

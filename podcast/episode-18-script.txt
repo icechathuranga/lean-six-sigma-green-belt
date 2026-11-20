@@ -1,0 +1,27 @@
+Episode Eighteen. Hypothesis testing, in plain English.
+
+Here's the idea that makes beginners nervous and really needn't. Suppose you change something in your process, and the average time drops from fourteen point seven hours to eleven point seven hours. Lovely. But here's the honest question, is that a genuine improvement, or did you just get lucky this week? A hypothesis test is a mathematical rule that answers precisely that, is the difference real, or is it chance?
+
+The logic runs like a courtroom, so let me use that picture. You begin by assuming nothing has changed. That starting assumption is called the null hypothesis, and it says the two groups are really the same, and any difference you see is just chance wobble. Opposite it stands the alternative hypothesis, which says no, there's a real difference here. In court, the null hypothesis is innocent until proven guilty. It stands until the evidence against it is strong enough.
+
+And the evidence is a single number the test produces, the p-value. The p-value is the probability of seeing a difference this big if nothing had really changed. So a small p-value means the just luck story has become very hard to believe. By convention, if the p-value falls below zero point zero five, you reject the null hypothesis and declare the difference statistically significant, a real effect. If the p-value is zero point zero five or higher, you simply can't claim a real difference, it might still be noise.
+
+Let's run the real example. Open the before and after cycle time file in your datasets folder, a process time with thirty samples taken before a change, and thirty taken after. The before group averages about fourteen point seven hours. The after group averages about eleven point seven hours. That's an improvement of roughly three hours, about twenty percent faster. Promising, but is it solid? The right tool for comparing two averages of continuous data is the two-sample t-test, and here it produces a t-value of about two point six. Anything beyond roughly two is enough to push the p-value below zero point zero five, so the improvement is statistically significant. It's very unlikely to be mere luck.
+
+The good news is you never compute this by hand. Your spreadsheet has a built-in function where you hand it the before numbers and the after numbers, and it returns the p-value directly. A quick word on which test is which, just so you recognise the names. The two-sample t-test compares two group averages. A test called Anova compares three or more averages at once. And the chi-square test compares counts or proportions across categories, the discrete kind of data.
+
+The real Green Belt skill isn't the arithmetic, it's judgement. Frame the question clearly, pick roughly the right test, read the p-value, and then, crucially, don't over-claim. And carry this companion warning with you always, correlation is not causation. Two things moving together does not prove that one is causing the other.
+
+Let's gather the words. A hypothesis test is a rule for deciding whether a difference is real or just chance. The null hypothesis is the default, no real difference. The alternative hypothesis says there is a real difference. The p-value is the probability of your observed difference if the null were true, and below zero point zero five counts as significant. Statistically significant means unlikely to be down to chance. The t-test, Anova, and the chi-square test handle two averages, three or more averages, and category counts. And correlation is not causation, moving together is never, by itself, proof of cause.
+
+Here's your task before the next episode. In the before and after file, take the average of each column, then use your spreadsheet's t-test function on the two ranges. Is the p-value below zero point zero five? Write a one-line conclusion in plain words, something like, the change cut the time from about fourteen point seven to about eleven point seven hours, and the p-value is below zero point zero five, so the improvement is real, not luck.
+
+And now three quick questions to check it stuck. I'll pause after each, so you can answer in your head first.
+
+Question one. What is a p-value, in plain words? ... The answer: the chance of seeing a difference this big if nothing had really changed.
+
+Question two. The p-value is zero point three. Is your result significant? ... The answer: no, it's above zero point zero five, so you can't claim a real difference.
+
+Question three. Which test compares two group averages? ... The answer: a two-sample t-test.
+
+That's episode eighteen. Next time, we round off Analyze by looking forward at risk, ranking what could go wrong before it does. See you there.

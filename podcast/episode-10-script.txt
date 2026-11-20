@@ -1,0 +1,23 @@
+Episode Ten. Stakeholders, teams, and finishing Define.
+
+Last time we drew the process from above with SIPOC. Now we finish Module Two with the part that quietly decides whether a project lives or dies: the people. Because here's something worth holding on to, improvement is a team sport, and projects fail far more often on people than they ever fail on mathematics. So let's look at two tools for handling the human side.
+
+The first is simply knowing the roles on a project. There's the sponsor, sometimes called the champion. That's a senior person who genuinely wants this fixed, who removes the blockers in your way, and who owns the budget. The rule here is blunt: no sponsor, no project. Then there's the process owner, the person who runs this process day to day, and who will own the result after you've moved on. Involve them early, or your lovely fix simply won't stick. Then there are the team members, the people who actually do the work, and who know, as they say, where all the bodies are buried. And then there's you, the Green Belt, who leads the project, picks the right tools, and keeps the whole thing moving.
+
+The second tool is stakeholder analysis. You list everyone the change affects, and for each person you judge two things: first, how much they're impacted, and second, whether, right now, they support the change or resist it. And let me say this plainly, resistance is completely normal. People fear more work, or they fear getting the blame. Your job is to plan how you'll bring the resistant ones along, and usually that means involving them, listening to them, and showing them the data. There's a simple grid that helps here. You plot each person by their Power, high or low, against their Interest, high or low. The people with high power and high interest, you manage closely. The people with low power and low interest, you simply monitor. It tells you where to spend your attention.
+
+And now, the finish line for Define. Before you leave this phase, there's a gate check, and you should have four things in hand: a signed charter, a Critical to Quality requirement, a completed SIPOC, and your key stakeholders on board. If any one of those is missing, don't move on to Measure yet. The gate is there to protect you.
+
+Let's gather today's terms. The sponsor, or champion, is the senior owner who clears the blockers. The process owner is the person who runs the process and inherits your fix. Stakeholder analysis is mapping out who's affected, and who supports versus who resists. The Power and Interest grid helps you decide how much attention each person needs. And a gate, also called a tollgate, is a checkpoint at the end of each phase before you're allowed to proceed.
+
+Here's your task before next time. List the stakeholders of your process. Mark each one as a Supporter, a Neutral, or a Resister, and for every resister, jot down one concrete action to bring them on side. Then run your Define gate check: do you have the charter, the Critical to Quality requirement, the SIPOC, and the stakeholders? When you do, tick it off in your progress tracker.
+
+And now, three quick questions to check it stuck. I'll pause after each.
+
+Question one. Why must you involve the process owner early? ... Because they inherit the fix, and without them, it won't stick.
+
+Question two. What is a tollgate? ... A checkpoint at the end of a phase, before you're allowed to move on to the next one.
+
+Question three. Name the four things you need to finish Define. ... A charter, a Critical to Quality requirement, a SIPOC, and engaged stakeholders.
+
+That's episode ten, and that completes Module Two. You can now frame a real project. Next time, we begin Module Three, Measure, the longest module of all, where we learn to put honest, trustworthy numbers on the problem. See you there.
