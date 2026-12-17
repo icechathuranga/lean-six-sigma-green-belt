@@ -273,3 +273,8 @@ footer{padding-block:32px 44px; color:var(--muted); font-size:13px; border-top:1
 .dl-btn{display:inline-flex; align-items:center; gap:8px; background:var(--accent-soft); color:var(--accent-ink); text-decoration:none; font-family:"Space Grotesk",sans-serif; font-weight:600; font-size:14px; padding:10px 16px; border-radius:10px; border:1px solid color-mix(in srgb,var(--accent) 45%,var(--border))}
 .dl-btn:hover{border-color:var(--accent); background:color-mix(in srgb,var(--accent-soft) 70%, var(--accent) 12%)}
 .dl-note{font-size:12.5px; color:var(--muted)}
+/* ---- podcast: play all ---- */
+.pod-playbar{display:flex; flex-wrap:wrap; align-items:center; gap:10px 14px; margin:2px 0 26px}
+.pod-playbar #play-all{cursor:pointer}
+.pod-playbar #play-all.is-playing{background:var(--surface); color:var(--accent-ink); border-color:color-mix(in srgb,var(--accent) 45%,var(--border))}
+.pod-nowplaying{font-family:"Space Grotesk",sans-serif; font-weight:600; font-size:13px; color:var(--accent-ink); min-width:0; max-width:100%; overflow:hidden; text-overflow:ellipsis; white-space:nowrap}
